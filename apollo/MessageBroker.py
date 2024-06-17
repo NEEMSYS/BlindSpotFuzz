@@ -85,6 +85,8 @@ class MessageBroker:
 
             for runner in self.runners:
                 blindspot_angle = 0
+                if runner.nid not in locations:
+                    continue
                 ego_position = locations[runner.nid].pose.position
                 ego_orientation = locations[runner.nid].pose.orientation
                 # Get leading vehicles ID and position (ID is used to get the hidden vehicle if there is blindspot)

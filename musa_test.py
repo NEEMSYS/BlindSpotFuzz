@@ -1,15 +1,6 @@
 import random
 
+allowed_start = ['lane_0', 'lane_1', 'lane_2', 'lane_3', 'lane_10', 'lane_11', 'lane_12', 'lane_13', 'lane_16', 'lane_17', 'lane_29', 'lane_31']
 
-def is_less(i):
-    return i < 5
-
-print(sorted(random.sample(range(100000, 999999), k=3)))
-
-d = {1:'musa',2:'seydu',3:'soul'}
-l = [3,4,5,6,7]
-print(d.values())
-overlap = 90
-overlap = overlap if overlap < 90 else 0
-print(overlap)
-
+random.shuffle(allowed_start)
+print(allowed_start)

@@ -48,11 +48,12 @@ def eval_scenario(ind: Scenario):
         obs_routing_map[a.nid] = r.routing_str
 
     unique_violation = 0
-    duplicate_violation = 0
+    blindspot_angle = list()
     min_distance = list()
     decisions = set()
     for a, r in runners:
         min_distance.append(a.get_min_distance())
+        blindspot_angle.append(a.get_blindspot_angle())
         decisions.update(a.get_decisions())
         c_name = a.container.container_name
         r_name = f"{c_name}.{s_name}.00000"
@@ -96,7 +97,7 @@ def eval_scenario(ind: Scenario):
     __t_analysis_finish = datetime.now()
     performance_tracker['scenario_analysis'].append((__t_analysis_finish - __t_analysis_start).total_seconds())
 
-    return min(min_distance), len(decisions), conflict, unique_violation
+    return min(min_distance), max(blindspot_angle), len(decisions), conflict, unique_violation
 
 # MUTATION OPERATOR
 

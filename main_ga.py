@@ -89,7 +89,7 @@ def mut_ad_section(ind: ADSection):
     mut_pb = random()
 
     # remove a random 1
-    if mut_pb < 0.1 and len(ind.adcs) > 2:
+    if mut_pb < 0.1 and len(ind.adcs) > 3:
         shuffle(ind.adcs)
         ind.adcs.pop()
         ind.adjust_time()

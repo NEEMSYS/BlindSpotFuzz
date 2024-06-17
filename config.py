@@ -34,11 +34,11 @@ SCENARIO_UPPER_LIMIT = 30
 """The length of each scenario (in seconds)"""
 INSTANCE_MAX_WAIT_TIME = 15
 """The maximum time before the last ADS instance starts moving"""
-MAX_ADC_COUNT = 3
+MAX_ADC_COUNT = 5
 """Number of ADS instances you wish to run simultaneously"""
 MAX_PD_COUNT = 5
 """Number of pedestrians you wish to include in simulations"""
-RUN_FOR_HOUR = 12
+RUN_FOR_HOUR = 10
 """Number of hours you wish to run"""
 HD_MAP_PATH = f'{DT_ROOT}/data/maps/borregas_ave/base_map.bin'
 """
