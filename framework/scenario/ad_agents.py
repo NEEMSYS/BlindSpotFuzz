@@ -74,8 +74,7 @@ class ADAgent:
         :rtype: ADAgent
         """
         ma = MapParser.get_instance()
-        #allowed_start = list(ma.get_lanes_not_in_junction())
-        allowed_start = ['lane_3', 'lane_17', 'lane_11', 'lane_2', 'lane_16', 'lane_1', 'lane_0', 'lane_31', 'lane_12', 'lane_29', 'lane_10', 'lane_13']
+        allowed_start = list(ma.get_lanes_not_in_junction())
         start_r = ''
         routing = None
         while True:

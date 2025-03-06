@@ -1,6 +1,5 @@
-from random import random
 from apollo.ApolloContainer import ApolloContainer
-from config import APOLLO_ROOT, HD_MAP_PATH, MAX_ADC_COUNT
+from config import APOLLO_ROOT, HD_MAP_PATH
 from framework.scenario import Scenario
 from hdmap.MapParser import MapParser
 from framework.scenario.ScenarioRunner import ScenarioRunner

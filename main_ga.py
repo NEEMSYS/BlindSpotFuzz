@@ -3,7 +3,7 @@ from datetime import datetime
 import pickle
 from random import random, sample, shuffle, randint
 import shutil
-from config import APOLLO_ROOT, HD_MAP_PATH, MAX_ADC_COUNT, MAX_PD_COUNT, RECORDS_DIR, RUN_FOR_HOUR
+from config import APOLLO_ROOT, HD_MAP_PATH, SEED_SCENES_DIR, MAX_ADC_COUNT, MAX_PD_COUNT, RECORDS_DIR, RUN_FOR_HOUR
 from apollo.ApolloContainer import ApolloContainer
 from framework.oracles import RecordAnalyzer
 from framework.oracles.ViolationTracker import ViolationTracker
@@ -89,7 +89,7 @@ def mut_ad_section(ind: ADSection):
     mut_pb = random()
 
     # remove a random 1
-    if mut_pb < 0.1 and len(ind.adcs) > 3:
+    if mut_pb < 0.1 and len(ind.adcs) > 4:
         shuffle(ind.adcs)
         ind.adcs.pop()
         ind.adjust_time()
@@ -161,10 +161,8 @@ def mut_tc_section(ind: TCSection):
 
 def mut_scenario(ind: Scenario):
     mut_pb = random()
-    if mut_pb < 1/3:
+    if mut_pb < 2/3:
         ind.ad_section = mut_ad_section(ind.ad_section)
-    elif mut_pb < 2/3:
-        ind.pd_section = mut_pd_section(ind.pd_section)
     else:
         ind.tc_section = mut_tc_section(ind.tc_section)
     return ind,
@@ -253,13 +251,9 @@ def cx_tc_section(ind1: TCSection, ind2: TCSection):
 
 def cx_scenario(ind1: Scenario, ind2: Scenario):
     cx_pb = random()
-    if cx_pb < 0.6:
+    if cx_pb < 0.8:
         ind1.ad_section, ind2.ad_section = cx_ad_section(
             ind1.ad_section, ind2.ad_section
-        )
-    elif cx_pb < 0.6 + 0.2:
-        ind1.pd_section, ind2.pd_section = cx_pd_section(
-            ind1.pd_section, ind2.pd_section
         )
     else:
         ind1.tc_section, ind2.tc_section = cx_tc_section(
@@ -298,7 +292,8 @@ def main():
 
     # start GA
     start_time = datetime.now()
-    population = [Scenario.get_conflict_one() for _ in range(POP_SIZE)]
+    # population = [Scenario.get_conflict_one() for _ in range(POP_SIZE)]
+    population = [Scenario.from_json(f'{SEED_SCENES_DIR}/{i}.json') for i in range(POP_SIZE)]
     for index, c in enumerate(population):
         c.gid = 0
         c.cid = index

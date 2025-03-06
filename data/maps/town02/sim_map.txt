@@ -1,0 +1,4239 @@
+header {
+  version: "1"
+  date: "2024-09-23T14:46:54"
+  projection {
+    proj: "+proj=utm +zone=0 +ellps=WGS84 +datum=WGS84 +units=m +no_defs"
+  }
+  rev_major: "1"
+  rev_minor: "6"
+  left: -120.07681037901699
+  top: 24.029993344895043
+  right: 120.36361984250665
+  bottom: -99.920172846326309
+  vendor: "MathWorks"
+}
+junction {
+  id {
+    id: "3"
+  }
+  polygon {
+    point {
+      x: -5.8740839557143731
+      y: 3.8233037268077994
+      z: 0
+    }
+    point {
+      x: -5.8536519031360452
+      y: -6.6766763937080214
+      z: 0
+    }
+    point {
+      x: -3.8535307904823353
+      y: -9.1737332118384423
+      z: 0
+    }
+    point {
+      x: 3.1464692007998969
+      y: -9.1733838570764412
+      z: 0
+    }
+    point {
+      x: 5.645391849908842
+      y: -6.6543002497662211
+      z: 0
+    }
+    point {
+      x: 5.6249597973305141
+      y: 3.8456798707496
+      z: 0
+    }
+  }
+}
+lane {
+  id {
+    id: "road_0_lane_0_-1"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -100.0734050369206
+          y: 1.8899966873486833
+        }
+        point {
+          x: -5.8706786136179847
+          y: 2.0733070400551625
+        }
+      }
+      s: 0
+      start_position {
+        x: -100.0734050369206
+        y: 1.8899966873486833
+        z: 0
+      }
+      length: 94.202904776174535
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -100.07681037901699
+            y: 3.63999337410132
+          }
+          point {
+            x: -5.8740839557143731
+            y: 3.8233037268077994
+          }
+        }
+        s: 0
+        start_position {
+          x: -100.07681037901699
+          y: 3.63999337410132
+          z: 0
+        }
+        length: 94.202904776174535
+      }
+    }
+    length: 94.202904776174535
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -100.06999969482422
+            y: 0.14000000059604645
+          }
+          point {
+            x: -5.8672732715215972
+            y: 0.32331035330252567
+          }
+        }
+        s: 0
+        start_position {
+          x: -100.06999969482422
+          y: 0.14000000059604645
+          z: 0
+        }
+        length: 94.202904776174535
+      }
+    }
+    length: 94.202904776174535
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 94.202904776174535
+  speed_limit: 15.6464
+  successor_id {
+    id: "road_4_lane_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "road_0_lane_0_-2"
+  }
+  type: CITY_DRIVING
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "road_0_lane_0_-2"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -100.06659435272783
+          y: -1.6099966861565904
+        }
+        point {
+          x: -5.8638679294252087
+          y: -1.4266863334501112
+        }
+      }
+      s: 0
+      start_position {
+        x: -100.06659435272783
+        y: -1.6099966861565904
+        z: 0
+      }
+      length: 94.202904776174535
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -100.06999969482422
+            y: 0.14000000059604645
+          }
+          point {
+            x: -5.8672732715215972
+            y: 0.32331035330252567
+          }
+        }
+        s: 0
+        start_position {
+          x: -100.06999969482422
+          y: 0.14000000059604645
+          z: 0
+        }
+        length: 94.202904776174535
+      }
+    }
+    length: 94.202904776174535
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -100.06318901063145
+            y: -3.3599933729092273
+          }
+          point {
+            x: -5.8604625873288212
+            y: -3.1766830202027481
+          }
+        }
+        s: 0
+        start_position {
+          x: -100.06318901063145
+          y: -3.3599933729092273
+          z: 0
+        }
+        length: 94.202904776174535
+      }
+    }
+    length: 94.202904776174535
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 94.202904776174535
+  speed_limit: 15.6464
+  successor_id {
+    id: "road_4_lane_0_-2"
+  }
+  left_neighbor_forward_lane_id {
+    id: "road_0_lane_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "road_0_lane_0_-3"
+  }
+  type: CITY_DRIVING
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "road_0_lane_0_-3"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -100.05978366853506
+          y: -5.1099900596618646
+        }
+        point {
+          x: -5.8570572452324328
+          y: -4.9266797069553849
+        }
+      }
+      s: 0
+      start_position {
+        x: -100.05978366853506
+        y: -5.1099900596618646
+        z: 0
+      }
+      length: 94.202904776174549
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -100.06318901063145
+            y: -3.3599933729092273
+          }
+          point {
+            x: -5.8604625873288212
+            y: -3.1766830202027481
+          }
+        }
+        s: 0
+        start_position {
+          x: -100.06318901063145
+          y: -3.3599933729092273
+          z: 0
+        }
+        length: 94.202904776174549
+      }
+    }
+    length: 94.202904776174549
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -100.05637832643868
+            y: -6.859986746414501
+          }
+          point {
+            x: -5.8536519031360452
+            y: -6.6766763937080214
+          }
+        }
+        s: 0
+        start_position {
+          x: -100.05637832643868
+          y: -6.859986746414501
+          z: 0
+        }
+        length: 94.202904776174549
+      }
+    }
+    length: 94.202904776174549
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  length: 94.202904776174549
+  speed_limit: 15.6464
+  successor_id {
+    id: "road_4_lane_0_-3"
+  }
+  left_neighbor_forward_lane_id {
+    id: "road_0_lane_0_-2"
+  }
+  type: CITY_DRIVING
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "road_1_lane_0_-1"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 5.6283651394269025
+          y: 2.0956831839969632
+        }
+        point {
+          x: 100.34659313202471
+          y: 2.2799966581424509
+        }
+      }
+      s: 0
+      start_position {
+        x: 5.6283651394269025
+        y: 2.0956831839969632
+        z: 0
+      }
+      length: 94.718407321462536
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 5.6249597973305141
+            y: 3.8456798707496
+          }
+          point {
+            x: 100.34318778992832
+            y: 4.0299933448950878
+          }
+        }
+        s: 0
+        start_position {
+          x: 5.6249597973305141
+          y: 3.8456798707496
+          z: 0
+        }
+        length: 94.718407321462536
+      }
+    }
+    length: 94.718407321462536
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 5.63177048152329
+            y: 0.34568649724432632
+          }
+          point {
+            x: 100.34999847412109
+            y: 0.529999971389814
+          }
+        }
+        s: 0
+        start_position {
+          x: 5.63177048152329
+          y: 0.34568649724432632
+          z: 0
+        }
+        length: 94.718407321462536
+      }
+    }
+    length: 94.718407321462536
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 94.718407321462536
+  speed_limit: 15.6464
+  predecessor_id {
+    id: "road_4_lane_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "road_1_lane_0_-2"
+  }
+  type: CITY_DRIVING
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "road_1_lane_0_-2"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 5.6351758236196785
+          y: -1.4043101895083105
+        }
+        point {
+          x: 100.35340381621748
+          y: -1.2199967153628228
+        }
+      }
+      s: 0
+      start_position {
+        x: 5.6351758236196785
+        y: -1.4043101895083105
+        z: 0
+      }
+      length: 94.718407321462536
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 5.63177048152329
+            y: 0.34568649724432632
+          }
+          point {
+            x: 100.34999847412109
+            y: 0.529999971389814
+          }
+        }
+        s: 0
+        start_position {
+          x: 5.63177048152329
+          y: 0.34568649724432632
+          z: 0
+        }
+        length: 94.718407321462536
+      }
+    }
+    length: 94.718407321462536
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 5.638581165716066
+            y: -3.1543068762609474
+          }
+          point {
+            x: 100.35680915831387
+            y: -2.9699934021154597
+          }
+        }
+        s: 0
+        start_position {
+          x: 5.638581165716066
+          y: -3.1543068762609474
+          z: 0
+        }
+        length: 94.718407321462536
+      }
+    }
+    length: 94.718407321462536
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 94.718407321462536
+  speed_limit: 15.6464
+  predecessor_id {
+    id: "road_4_lane_0_-2"
+  }
+  predecessor_id {
+    id: "road_9_lane_0_-1"
+  }
+  left_neighbor_forward_lane_id {
+    id: "road_1_lane_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "road_1_lane_0_-3"
+  }
+  type: CITY_DRIVING
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "road_1_lane_0_-3"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 5.6419865078124545
+          y: -4.9043035630135847
+        }
+        point {
+          x: 100.36021450041025
+          y: -4.7199900888680961
+        }
+      }
+      s: 0
+      start_position {
+        x: 5.6419865078124545
+        y: -4.9043035630135847
+        z: 0
+      }
+      length: 94.718407321462536
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 5.638581165716066
+            y: -3.1543068762609474
+          }
+          point {
+            x: 100.35680915831387
+            y: -2.9699934021154597
+          }
+        }
+        s: 0
+        start_position {
+          x: 5.638581165716066
+          y: -3.1543068762609474
+          z: 0
+        }
+        length: 94.718407321462536
+      }
+    }
+    length: 94.718407321462536
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 5.645391849908842
+            y: -6.6543002497662211
+          }
+          point {
+            x: 100.36361984250664
+            y: -6.4699867756207334
+          }
+        }
+        s: 0
+        start_position {
+          x: 5.645391849908842
+          y: -6.6543002497662211
+          z: 0
+        }
+        length: 94.718407321462536
+      }
+    }
+    length: 94.718407321462536
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  length: 94.718407321462536
+  speed_limit: 15.6464
+  predecessor_id {
+    id: "road_4_lane_0_-3"
+  }
+  predecessor_id {
+    id: "road_6_lane_0_-1"
+  }
+  left_neighbor_forward_lane_id {
+    id: "road_1_lane_0_-2"
+  }
+  type: CITY_DRIVING
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "road_2_lane_0_-1"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -2.0999999918600936
+          y: -79.9200855076358
+        }
+        point {
+          x: -2.1035307926617772
+          y: -9.173645873147942
+        }
+      }
+      s: 0
+      start_position {
+        x: -2.0999999918600936
+        y: -79.9200855076358
+        z: 0
+      }
+      length: 70.746439722595142
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -3.8499999896806516
+            y: -79.920172846326309
+          }
+          point {
+            x: -3.8535307904823353
+            y: -9.1737332118384423
+          }
+        }
+        s: 0
+        start_position {
+          x: -3.8499999896806516
+          y: -79.920172846326309
+          z: 0
+        }
+        length: 70.746439722595142
+      }
+    }
+    length: 70.746439722595142
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -0.34999999403953552
+            y: -79.919998168945312
+          }
+          point {
+            x: -0.35353079484121919
+            y: -9.1735585344574417
+          }
+        }
+        s: 0
+        start_position {
+          x: -0.34999999403953552
+          y: -79.919998168945312
+          z: 0
+        }
+        length: 70.746439722595142
+      }
+    }
+    length: 70.746439722595142
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 70.746439722595142
+  speed_limit: 15.6464
+  successor_id {
+    id: "road_9_lane_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "road_2_lane_0_-2"
+  }
+  type: CITY_DRIVING
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "road_2_lane_0_-2"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 1.4000000037810225
+          y: -79.9199108302548
+        }
+        point {
+          x: 1.3964692029793389
+          y: -9.1734711957669415
+        }
+      }
+      s: 0
+      start_position {
+        x: 1.4000000037810225
+        y: -79.9199108302548
+        z: 0
+      }
+      length: 70.746439722595156
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -0.34999999403953552
+            y: -79.919998168945312
+          }
+          point {
+            x: -0.35353079484121919
+            y: -9.1735585344574417
+          }
+        }
+        s: 0
+        start_position {
+          x: -0.34999999403953552
+          y: -79.919998168945312
+          z: 0
+        }
+        length: 70.746439722595156
+      }
+    }
+    length: 70.746439722595156
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 3.1500000016015806
+            y: -79.919823491564316
+          }
+          point {
+            x: 3.1464692007998969
+            y: -9.1733838570764412
+          }
+        }
+        s: 0
+        start_position {
+          x: 3.1500000016015806
+          y: -79.919823491564316
+          z: 0
+        }
+        length: 70.746439722595156
+      }
+    }
+    length: 70.746439722595156
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  length: 70.746439722595156
+  speed_limit: 15.6464
+  successor_id {
+    id: "road_6_lane_0_-1"
+  }
+  left_neighbor_forward_lane_id {
+    id: "road_2_lane_0_-1"
+  }
+  type: CITY_DRIVING
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "road_4_lane_0_-1"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -5.8706786136179847
+          y: 2.0733070400551625
+        }
+        point {
+          x: 5.628365139426899
+          y: 2.0956831839969632
+        }
+      }
+      s: 0
+      start_position {
+        x: -5.8706786136179847
+        y: 2.0733070400551625
+        z: 0
+      }
+      length: 11.499065524044042
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -5.8740839557143731
+            y: 3.8233037268077994
+          }
+          point {
+            x: 5.6249597973305105
+            y: 3.8456798707496
+          }
+        }
+        s: 0
+        start_position {
+          x: -5.8740839557143731
+          y: 3.8233037268077994
+          z: 0
+        }
+        length: 11.499065524044042
+      }
+    }
+    length: 11.499065524044042
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -5.8672732715215972
+            y: 0.32331035330252567
+          }
+          point {
+            x: 5.6317704815232865
+            y: 0.34568649724432632
+          }
+        }
+        s: 0
+        start_position {
+          x: -5.8672732715215972
+          y: 0.32331035330252567
+          z: 0
+        }
+        length: 11.499065524044042
+      }
+    }
+    length: 11.499065524044042
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 11.499065524044042
+  speed_limit: 15.6464
+  predecessor_id {
+    id: "road_0_lane_0_-1"
+  }
+  successor_id {
+    id: "road_1_lane_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "road_4_lane_0_-2"
+  }
+  type: CITY_DRIVING
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "road_4_lane_0_-2"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -5.8638679294252087
+          y: -1.4266863334501112
+        }
+        point {
+          x: 5.635175823619675
+          y: -1.4043101895083105
+        }
+      }
+      s: 0
+      start_position {
+        x: -5.8638679294252087
+        y: -1.4266863334501112
+        z: 0
+      }
+      length: 11.499065524044042
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -5.8672732715215972
+            y: 0.32331035330252567
+          }
+          point {
+            x: 5.6317704815232865
+            y: 0.34568649724432632
+          }
+        }
+        s: 0
+        start_position {
+          x: -5.8672732715215972
+          y: 0.32331035330252567
+          z: 0
+        }
+        length: 11.499065524044042
+      }
+    }
+    length: 11.499065524044042
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -5.8604625873288212
+            y: -3.1766830202027481
+          }
+          point {
+            x: 5.6385811657160625
+            y: -3.1543068762609474
+          }
+        }
+        s: 0
+        start_position {
+          x: -5.8604625873288212
+          y: -3.1766830202027481
+          z: 0
+        }
+        length: 11.499065524044042
+      }
+    }
+    length: 11.499065524044042
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 11.499065524044042
+  speed_limit: 15.6464
+  predecessor_id {
+    id: "road_0_lane_0_-2"
+  }
+  successor_id {
+    id: "road_1_lane_0_-2"
+  }
+  left_neighbor_forward_lane_id {
+    id: "road_4_lane_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "road_4_lane_0_-3"
+  }
+  type: CITY_DRIVING
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "road_4_lane_0_-3"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -5.8570572452324328
+          y: -4.9266797069553849
+        }
+        point {
+          x: 5.6419865078124509
+          y: -4.9043035630135847
+        }
+      }
+      s: 0
+      start_position {
+        x: -5.8570572452324328
+        y: -4.9266797069553849
+        z: 0
+      }
+      length: 11.499065524044042
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -5.8604625873288212
+            y: -3.1766830202027481
+          }
+          point {
+            x: 5.6385811657160625
+            y: -3.1543068762609474
+          }
+        }
+        s: 0
+        start_position {
+          x: -5.8604625873288212
+          y: -3.1766830202027481
+          z: 0
+        }
+        length: 11.499065524044042
+      }
+    }
+    length: 11.499065524044042
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -5.8536519031360452
+            y: -6.6766763937080214
+          }
+          point {
+            x: 5.6453918499088385
+            y: -6.6543002497662211
+          }
+        }
+        s: 0
+        start_position {
+          x: -5.8536519031360452
+          y: -6.6766763937080214
+          z: 0
+        }
+        length: 11.499065524044042
+      }
+    }
+    length: 11.499065524044042
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  length: 11.499065524044042
+  speed_limit: 15.6464
+  predecessor_id {
+    id: "road_0_lane_0_-3"
+  }
+  successor_id {
+    id: "road_1_lane_0_-3"
+  }
+  left_neighbor_forward_lane_id {
+    id: "road_4_lane_0_-2"
+  }
+  type: CITY_DRIVING
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "road_6_lane_0_-1"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 1.3964692029793389
+          y: -9.1734711957669415
+        }
+        point {
+          x: 1.458632435975562
+          y: -7.9025897104884182
+        }
+        point {
+          x: 1.9438286625265033
+          y: -6.6451258524173076
+        }
+        point {
+          x: 2.9843028028390686
+          y: -5.5493721951976696
+        }
+        point {
+          x: 4.2125196041110584
+          y: -5.0038297955719138
+        }
+        point {
+          x: 5.6419865078124429
+          y: -4.9043035630135847
+        }
+      }
+      s: 0
+      start_position {
+        x: 1.3964692029793389
+        y: -9.1734711957669415
+        z: 0
+      }
+      length: 6.9331568033781483
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -0.35353079484121924
+            y: -9.1735585344574417
+          }
+          point {
+            x: -0.26179476150439751
+            y: -7.5822301341195306
+          }
+          point {
+            x: 0.45411239829053984
+            y: -5.7268418810496016
+          }
+          point {
+            x: 1.2250967253569309
+            y: -4.7483825491829865
+          }
+          point {
+            x: 2.8626923433208833
+            y: -3.6202269616269582
+          }
+          point {
+            x: 4.7976511918934648
+            y: -3.1615454904083329
+          }
+          point {
+            x: 5.6385811657160554
+            y: -3.1543068762609474
+          }
+        }
+        s: 0
+        start_position {
+          x: -0.35353079484121924
+          y: -9.1735585344574417
+          z: 0
+        }
+        length: 6.9331568033781483
+      }
+    }
+    length: 6.9331568033781483
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 3.1464692007998969
+            y: -9.1733838570764412
+          }
+          point {
+            x: 3.2758525149348916
+            y: -7.8814304214856143
+          }
+          point {
+            x: 3.9771073540253838
+            y: -6.9904964518611052
+          }
+          point {
+            x: 4.9638676753489905
+            y: -6.6575964169006348
+          }
+          point {
+            x: 5.6453918499088305
+            y: -6.6543002497662211
+          }
+        }
+        s: 0
+        start_position {
+          x: 3.1464692007998969
+          y: -9.1733838570764412
+          z: 0
+        }
+        length: 6.9331568033781483
+      }
+    }
+    length: 6.9331568033781483
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  length: 6.9331568033781483
+  speed_limit: 15.6464
+  predecessor_id {
+    id: "road_2_lane_0_-2"
+  }
+  successor_id {
+    id: "road_1_lane_0_-3"
+  }
+  type: CITY_DRIVING
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "road_9_lane_0_-1"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -2.1035307926617892
+          y: -9.1736458731479278
+        }
+        point {
+          x: -1.9945430271006659
+          y: -7.77966903190511
+        }
+        point {
+          x: -1.6705328827935531
+          y: -6.5270667136135216
+        }
+        point {
+          x: -1.1407137753079604
+          y: -5.346690987521808
+        }
+        point {
+          x: -0.42014286870928319
+          y: -4.2720874746078881
+        }
+        point {
+          x: 1.1149780061287038
+          y: -2.8206156199503658
+        }
+        point {
+          x: 2.2303479286600219
+          y: -2.1613337225021474
+        }
+        point {
+          x: 3.4411009150388976
+          y: -1.700053015811444
+        }
+        point {
+          x: 4.7123991848233908
+          y: -1.4500462286367901
+        }
+        point {
+          x: 5.6349437956744826
+          y: -1.4043106410146331
+        }
+      }
+      s: 0
+      start_position {
+        x: -2.1035307926617892
+        y: -9.1736458731479278
+        z: 0
+      }
+      length: 12.208306327031492
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -3.8535307904823473
+            y: -9.173733211838428
+          }
+          point {
+            x: -3.7196906833135075
+            y: -7.4857888449864625
+          }
+          point {
+            x: -3.3218004614608296
+            y: -5.94757091238429
+          }
+          point {
+            x: -2.6711731711639728
+            y: -4.49804852002678
+          }
+          point {
+            x: -1.7862992777855697
+            y: -3.1784162873035013
+          }
+          point {
+            x: -1.1142944445304921
+            y: -2.4254464801565838
+          }
+          point {
+            x: 0.09993783892017527
+            y: -1.3950653897047656
+          }
+          point {
+            x: 1.470852856582729
+            y: -0.58473382541655283
+          }
+          point {
+            x: 2.9590043820780556
+            y: -0.0177679826178605
+          }
+          point {
+            x: 4.5215728669988469
+            y: 0.28951846301038353
+          }
+          point {
+            x: 5.5270244884386841
+            y: 0.345482670607157
+          }
+          point {
+            x: 5.6315384535780941
+            y: 0.34568604573800377
+          }
+        }
+        s: 0
+        start_position {
+          x: -3.8535307904823473
+          y: -9.173733211838428
+          z: 0
+        }
+        length: 12.208306327031492
+      }
+    }
+    length: 12.208306327031492
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -0.35353079484123118
+            y: -9.1735585344574275
+          }
+          point {
+            x: -0.26939537088782428
+            y: -8.0735492188237572
+          }
+          point {
+            x: 0.38974562054805206
+            y: -6.1953334550168364
+          }
+          point {
+            x: 1.3684632628646103
+            y: -4.8924110454412606
+          }
+          point {
+            x: 2.9898430007373151
+            y: -3.737933619587742
+          }
+          point {
+            x: 4.9032255026479348
+            y: -3.1896109202839638
+          }
+          point {
+            x: 5.63834913777087
+            y: -3.15430732776727
+          }
+        }
+        s: 0
+        start_position {
+          x: -0.35353079484123118
+          y: -9.1735585344574275
+          z: 0
+        }
+        length: 12.208306327031492
+      }
+    }
+    length: 12.208306327031492
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  length: 12.208306327031492
+  speed_limit: 15.6464
+  predecessor_id {
+    id: "road_2_lane_0_-1"
+  }
+  successor_id {
+    id: "road_1_lane_0_-2"
+  }
+  type: CITY_DRIVING
+  direction: FORWARD
+}
+road {
+  id {
+    id: "0"
+  }
+  section {
+    id {
+      id: "0"
+    }
+    lane_id {
+      id: "road_0_lane_0_-1"
+    }
+    lane_id {
+      id: "road_0_lane_0_-2"
+    }
+    lane_id {
+      id: "road_0_lane_0_-3"
+    }
+    boundary {
+      outer_polygon {
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: -100.07681037901699
+                  y: 3.63999337410132
+                }
+                point {
+                  x: -99.0768122723012
+                  y: 3.6419392838706846
+                }
+                point {
+                  x: -98.0768141655854
+                  y: 3.6438851936400494
+                }
+                point {
+                  x: -97.076816058869611
+                  y: 3.6458311034094137
+                }
+                point {
+                  x: -96.076817952153817
+                  y: 3.6477770131787786
+                }
+                point {
+                  x: -95.076819845438024
+                  y: 3.6497229229481429
+                }
+                point {
+                  x: -94.076821738722231
+                  y: 3.6516688327175078
+                }
+                point {
+                  x: -93.076823632006437
+                  y: 3.6536147424868721
+                }
+                point {
+                  x: -92.076825525290644
+                  y: 3.6555606522562369
+                }
+                point {
+                  x: -91.076827418574851
+                  y: 3.6575065620256013
+                }
+                point {
+                  x: -90.076829311859058
+                  y: 3.6594524717949661
+                }
+                point {
+                  x: -89.076831205143279
+                  y: 3.6613983815643305
+                }
+                point {
+                  x: -88.076833098427485
+                  y: 3.6633442913336953
+                }
+                point {
+                  x: -87.076834991711692
+                  y: 3.6652902011030597
+                }
+                point {
+                  x: -86.0768368849959
+                  y: 3.6672361108724241
+                }
+                point {
+                  x: -85.0768387782801
+                  y: 3.6691820206417889
+                }
+                point {
+                  x: -84.076840671564312
+                  y: 3.6711279304111533
+                }
+                point {
+                  x: -83.076842564848519
+                  y: 3.6730738401805181
+                }
+                point {
+                  x: -82.076844458132726
+                  y: 3.6750197499498825
+                }
+                point {
+                  x: -81.076846351416933
+                  y: 3.6769656597192473
+                }
+                point {
+                  x: -80.076848244701139
+                  y: 3.6789115694886116
+                }
+                point {
+                  x: -79.076850137985346
+                  y: 3.6808574792579765
+                }
+                point {
+                  x: -78.076852031269553
+                  y: 3.6828033890273408
+                }
+                point {
+                  x: -77.07685392455376
+                  y: 3.6847492987967057
+                }
+                point {
+                  x: -76.076855817837966
+                  y: 3.68669520856607
+                }
+                point {
+                  x: -75.076857711122173
+                  y: 3.6886411183354348
+                }
+                point {
+                  x: -74.0768596044064
+                  y: 3.6905870281047992
+                }
+                point {
+                  x: -73.0768614976906
+                  y: 3.692532937874164
+                }
+                point {
+                  x: -72.076863390974808
+                  y: 3.6944788476435284
+                }
+                point {
+                  x: -71.076865284259014
+                  y: 3.6964247574128928
+                }
+                point {
+                  x: -70.076867177543221
+                  y: 3.6983706671822576
+                }
+                point {
+                  x: -69.076869070827428
+                  y: 3.700316576951622
+                }
+                point {
+                  x: -68.076870964111635
+                  y: 3.7022624867209868
+                }
+                point {
+                  x: -67.076872857395841
+                  y: 3.7042083964903512
+                }
+                point {
+                  x: -66.076874750680048
+                  y: 3.706154306259716
+                }
+                point {
+                  x: -65.076876643964255
+                  y: 3.7081002160290804
+                }
+                point {
+                  x: -64.076878537248461
+                  y: 3.7100461257984452
+                }
+                point {
+                  x: -63.076880430532675
+                  y: 3.7119920355678095
+                }
+                point {
+                  x: -62.076882323816882
+                  y: 3.7139379453371744
+                }
+                point {
+                  x: -61.076884217101089
+                  y: 3.7158838551065387
+                }
+                point {
+                  x: -60.076886110385296
+                  y: 3.7178297648759031
+                }
+                point {
+                  x: -59.0768880036695
+                  y: 3.7197756746452679
+                }
+                point {
+                  x: -58.076889896953716
+                  y: 3.7217215844146323
+                }
+                point {
+                  x: -57.076891790237923
+                  y: 3.7236674941839971
+                }
+                point {
+                  x: -56.07689368352213
+                  y: 3.7256134039533615
+                }
+                point {
+                  x: -55.076895576806336
+                  y: 3.7275593137227263
+                }
+                point {
+                  x: -54.076897470090543
+                  y: 3.7295052234920907
+                }
+                point {
+                  x: -53.07689936337475
+                  y: 3.7314511332614555
+                }
+                point {
+                  x: -52.076901256658957
+                  y: 3.73339704303082
+                }
+                point {
+                  x: -51.076903149943163
+                  y: 3.7353429528001847
+                }
+                point {
+                  x: -50.07690504322737
+                  y: 3.7372888625695491
+                }
+                point {
+                  x: -49.076906936511584
+                  y: 3.7392347723389139
+                }
+                point {
+                  x: -48.076908829795791
+                  y: 3.7411806821082783
+                }
+                point {
+                  x: -47.07691072308
+                  y: 3.7431265918776431
+                }
+                point {
+                  x: -46.076912616364204
+                  y: 3.7450725016470074
+                }
+                point {
+                  x: -45.076914509648411
+                  y: 3.7470184114163718
+                }
+                point {
+                  x: -44.076916402932618
+                  y: 3.7489643211857366
+                }
+                point {
+                  x: -43.076918296216824
+                  y: 3.750910230955101
+                }
+                point {
+                  x: -42.076920189501031
+                  y: 3.7528561407244658
+                }
+                point {
+                  x: -41.076922082785238
+                  y: 3.75480205049383
+                }
+                point {
+                  x: -40.076923976069452
+                  y: 3.756747960263195
+                }
+                point {
+                  x: -39.076925869353659
+                  y: 3.7586938700325594
+                }
+                point {
+                  x: -38.076927762637865
+                  y: 3.7606397798019242
+                }
+                point {
+                  x: -37.076929655922072
+                  y: 3.7625856895712886
+                }
+                point {
+                  x: -36.076931549206279
+                  y: 3.7645315993406534
+                }
+                point {
+                  x: -35.076933442490493
+                  y: 3.7664775091100178
+                }
+                point {
+                  x: -34.0769353357747
+                  y: 3.7684234188793821
+                }
+                point {
+                  x: -33.076937229058906
+                  y: 3.770369328648747
+                }
+                point {
+                  x: -32.076939122343113
+                  y: 3.7723152384181118
+                }
+                point {
+                  x: -31.076941015627316
+                  y: 3.7742611481874762
+                }
+                point {
+                  x: -30.076942908911523
+                  y: 3.7762070579568405
+                }
+                point {
+                  x: -29.07694480219573
+                  y: 3.7781529677262053
+                }
+                point {
+                  x: -28.076946695479936
+                  y: 3.7800988774955697
+                }
+                point {
+                  x: -27.076948588764143
+                  y: 3.7820447872649345
+                }
+                point {
+                  x: -26.07695048204835
+                  y: 3.7839906970342989
+                }
+                point {
+                  x: -25.076952375332556
+                  y: 3.7859366068036637
+                }
+                point {
+                  x: -24.076954268616763
+                  y: 3.7878825165730281
+                }
+                point {
+                  x: -23.07695616190097
+                  y: 3.7898284263423925
+                }
+                point {
+                  x: -22.076958055185177
+                  y: 3.7917743361117573
+                }
+                point {
+                  x: -21.076959948469383
+                  y: 3.7937202458811221
+                }
+                point {
+                  x: -20.07696184175359
+                  y: 3.7956661556504865
+                }
+                point {
+                  x: -19.076963735037797
+                  y: 3.7976120654198509
+                }
+                point {
+                  x: -18.076965628322004
+                  y: 3.7995579751892157
+                }
+                point {
+                  x: -17.076967521606225
+                  y: 3.80150388495858
+                }
+                point {
+                  x: -16.076969414890431
+                  y: 3.8034497947279449
+                }
+                point {
+                  x: -15.07697130817464
+                  y: 3.8053957044973092
+                }
+                point {
+                  x: -14.076973201458847
+                  y: 3.8073416142666741
+                }
+                point {
+                  x: -13.076975094743053
+                  y: 3.8092875240360384
+                }
+                point {
+                  x: -12.07697698802726
+                  y: 3.8112334338054032
+                }
+                point {
+                  x: -11.076978881311467
+                  y: 3.8131793435747676
+                }
+                point {
+                  x: -10.076980774595674
+                  y: 3.8151252533441324
+                }
+                point {
+                  x: -9.07698266787988
+                  y: 3.8170711631134968
+                }
+                point {
+                  x: -8.0769845611640871
+                  y: 3.8190170728828612
+                }
+                point {
+                  x: -7.076986454448293
+                  y: 3.820962982652226
+                }
+                point {
+                  x: -6.0769883477325
+                  y: 3.8229088924215908
+                }
+                point {
+                  x: -5.8740839557143731
+                  y: 3.8233037268077994
+                }
+              }
+              s: 0
+              start_position {
+                x: -100.07681037901699
+                y: 3.63999337410132
+                z: 0
+              }
+              length: 94.202904776174535
+            }
+          }
+          type: LEFT_BOUNDARY
+        }
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: -100.05637832643868
+                  y: -6.859986746414501
+                }
+                point {
+                  x: -99.056380219722882
+                  y: -6.8580408366451362
+                }
+                point {
+                  x: -98.056382113007089
+                  y: -6.8560949268757714
+                }
+                point {
+                  x: -97.0563840062913
+                  y: -6.8541490171064074
+                }
+                point {
+                  x: -96.0563858995755
+                  y: -6.8522031073370426
+                }
+                point {
+                  x: -95.056387792859709
+                  y: -6.8502571975676787
+                }
+                point {
+                  x: -94.056389686143916
+                  y: -6.8483112877983139
+                }
+                point {
+                  x: -93.056391579428123
+                  y: -6.8463653780289491
+                }
+                point {
+                  x: -92.05639347271233
+                  y: -6.8444194682595842
+                }
+                point {
+                  x: -91.056395365996536
+                  y: -6.8424735584902194
+                }
+                point {
+                  x: -90.056397259280743
+                  y: -6.8405276487208546
+                }
+                point {
+                  x: -89.056399152564964
+                  y: -6.8385817389514907
+                }
+                point {
+                  x: -88.056401045849171
+                  y: -6.8366358291821259
+                }
+                point {
+                  x: -87.056402939133378
+                  y: -6.8346899194127619
+                }
+                point {
+                  x: -86.056404832417584
+                  y: -6.8327440096433971
+                }
+                point {
+                  x: -85.056406725701791
+                  y: -6.8307980998740323
+                }
+                point {
+                  x: -84.056408618986
+                  y: -6.8288521901046675
+                }
+                point {
+                  x: -83.0564105122702
+                  y: -6.8269062803353027
+                }
+                point {
+                  x: -82.056412405554411
+                  y: -6.8249603705659387
+                }
+                point {
+                  x: -81.056414298838618
+                  y: -6.8230144607965739
+                }
+                point {
+                  x: -80.056416192122825
+                  y: -6.82106855102721
+                }
+                point {
+                  x: -79.056418085407032
+                  y: -6.8191226412578452
+                }
+                point {
+                  x: -78.056419978691238
+                  y: -6.81717673148848
+                }
+                point {
+                  x: -77.056421871975445
+                  y: -6.8152308217191155
+                }
+                point {
+                  x: -76.056423765259652
+                  y: -6.8132849119497507
+                }
+                point {
+                  x: -75.056425658543859
+                  y: -6.8113390021803859
+                }
+                point {
+                  x: -74.056427551828079
+                  y: -6.809393092411022
+                }
+                point {
+                  x: -73.056429445112286
+                  y: -6.8074471826416572
+                }
+                point {
+                  x: -72.0564313383965
+                  y: -6.8055012728722932
+                }
+                point {
+                  x: -71.0564332316807
+                  y: -6.8035553631029284
+                }
+                point {
+                  x: -70.0564351249649
+                  y: -6.8016094533335636
+                }
+                point {
+                  x: -69.056437018249113
+                  y: -6.7996635435641988
+                }
+                point {
+                  x: -68.05643891153332
+                  y: -6.797717633794834
+                }
+                point {
+                  x: -67.056440804817527
+                  y: -6.79577172402547
+                }
+                point {
+                  x: -66.056442698101733
+                  y: -6.7938258142561052
+                }
+                point {
+                  x: -65.05644459138594
+                  y: -6.7918799044867413
+                }
+                point {
+                  x: -64.056446484670147
+                  y: -6.7899339947173765
+                }
+                point {
+                  x: -63.056448377954339
+                  y: -6.7879880849480116
+                }
+                point {
+                  x: -62.056450271238546
+                  y: -6.7860421751786468
+                }
+                point {
+                  x: -61.056452164522753
+                  y: -6.784096265409282
+                }
+                point {
+                  x: -60.05645405780696
+                  y: -6.7821503556399181
+                }
+                point {
+                  x: -59.056455951091166
+                  y: -6.7802044458705533
+                }
+                point {
+                  x: -58.05645784437538
+                  y: -6.7782585361011893
+                }
+                point {
+                  x: -57.056459737659587
+                  y: -6.7763126263318245
+                }
+                point {
+                  x: -56.056461630943794
+                  y: -6.77436671656246
+                }
+                point {
+                  x: -55.056463524228
+                  y: -6.7724208067930949
+                }
+                point {
+                  x: -54.056465417512207
+                  y: -6.77047489702373
+                }
+                point {
+                  x: -53.056467310796414
+                  y: -6.7685289872543652
+                }
+                point {
+                  x: -52.056469204080621
+                  y: -6.7665830774850013
+                }
+                point {
+                  x: -51.056471097364827
+                  y: -6.7646371677156365
+                }
+                point {
+                  x: -50.056472990649034
+                  y: -6.7626912579462726
+                }
+                point {
+                  x: -49.056474883933248
+                  y: -6.7607453481769078
+                }
+                point {
+                  x: -48.056476777217455
+                  y: -6.7587994384075429
+                }
+                point {
+                  x: -47.056478670501662
+                  y: -6.7568535286381781
+                }
+                point {
+                  x: -46.056480563785868
+                  y: -6.7549076188688133
+                }
+                point {
+                  x: -45.056482457070075
+                  y: -6.7529617090994494
+                }
+                point {
+                  x: -44.056484350354282
+                  y: -6.7510157993300846
+                }
+                point {
+                  x: -43.056486243638489
+                  y: -6.7490698895607206
+                }
+                point {
+                  x: -42.056488136922695
+                  y: -6.7471239797913558
+                }
+                point {
+                  x: -41.0564900302069
+                  y: -6.745178070021991
+                }
+                point {
+                  x: -40.056491923491116
+                  y: -6.7432321602526262
+                }
+                point {
+                  x: -39.056493816775323
+                  y: -6.7412862504832614
+                }
+                point {
+                  x: -38.056495710059529
+                  y: -6.7393403407138965
+                }
+                point {
+                  x: -37.056497603343736
+                  y: -6.7373944309445326
+                }
+                point {
+                  x: -36.056499496627943
+                  y: -6.7354485211751678
+                }
+                point {
+                  x: -35.056501389912157
+                  y: -6.7335026114058039
+                }
+                point {
+                  x: -34.056503283196363
+                  y: -6.731556701636439
+                }
+                point {
+                  x: -33.05650517648057
+                  y: -6.7296107918670742
+                }
+                point {
+                  x: -32.056507069764777
+                  y: -6.7276648820977094
+                }
+                point {
+                  x: -31.056508963048991
+                  y: -6.7257189723283446
+                }
+                point {
+                  x: -30.056510856333198
+                  y: -6.7237730625589807
+                }
+                point {
+                  x: -29.056512749617404
+                  y: -6.7218271527896158
+                }
+                point {
+                  x: -28.056514642901611
+                  y: -6.7198812430202519
+                }
+                point {
+                  x: -27.056516536185818
+                  y: -6.7179353332508871
+                }
+                point {
+                  x: -26.056518429470025
+                  y: -6.7159894234815223
+                }
+                point {
+                  x: -25.056520322754231
+                  y: -6.7140435137121575
+                }
+                point {
+                  x: -24.056522216038438
+                  y: -6.7120976039427926
+                }
+                point {
+                  x: -23.056524109322645
+                  y: -6.7101516941734287
+                }
+                point {
+                  x: -22.056526002606851
+                  y: -6.7082057844040639
+                }
+                point {
+                  x: -21.056527895891058
+                  y: -6.7062598746346991
+                }
+                point {
+                  x: -20.056529789175265
+                  y: -6.7043139648653352
+                }
+                point {
+                  x: -19.056531682459472
+                  y: -6.70236805509597
+                }
+                point {
+                  x: -18.056533575743678
+                  y: -6.7004221453266055
+                }
+                point {
+                  x: -17.0565354690279
+                  y: -6.6984762355572407
+                }
+                point {
+                  x: -16.056537362312106
+                  y: -6.6965303257878759
+                }
+                point {
+                  x: -15.056539255596309
+                  y: -6.694584416018512
+                }
+                point {
+                  x: -14.056541148880516
+                  y: -6.6926385062491471
+                }
+                point {
+                  x: -13.056543042164723
+                  y: -6.6906925964797832
+                }
+                point {
+                  x: -12.05654493544893
+                  y: -6.6887466867104184
+                }
+                point {
+                  x: -11.056546828733136
+                  y: -6.6868007769410536
+                }
+                point {
+                  x: -10.056548722017343
+                  y: -6.6848548671716888
+                }
+                point {
+                  x: -9.05655061530155
+                  y: -6.6829089574023239
+                }
+                point {
+                  x: -8.0565525085857566
+                  y: -6.68096304763296
+                }
+                point {
+                  x: -7.0565544018699651
+                  y: -6.6790171378635952
+                }
+                point {
+                  x: -6.0565562951541718
+                  y: -6.67707122809423
+                }
+                point {
+                  x: -5.8536519031360452
+                  y: -6.6766763937080214
+                }
+              }
+              s: 0
+              start_position {
+                x: -100.05637832643868
+                y: -6.859986746414501
+                z: 0
+              }
+              length: 94.202904776174549
+            }
+          }
+          type: RIGHT_BOUNDARY
+        }
+      }
+    }
+  }
+}
+road {
+  id {
+    id: "1"
+  }
+  section {
+    id {
+      id: "0"
+    }
+    lane_id {
+      id: "road_1_lane_0_-1"
+    }
+    lane_id {
+      id: "road_1_lane_0_-2"
+    }
+    lane_id {
+      id: "road_1_lane_0_-3"
+    }
+    boundary {
+      outer_polygon {
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 5.6249597973305141
+                  y: 3.8456798707496
+                }
+                point {
+                  x: 6.6249579040463065
+                  y: 3.8476257805189649
+                }
+                point {
+                  x: 7.6249560107620988
+                  y: 3.8495716902883292
+                }
+                point {
+                  x: 8.6249541174778912
+                  y: 3.8515176000576936
+                }
+                point {
+                  x: 9.6249522241936827
+                  y: 3.8534635098270584
+                }
+                point {
+                  x: 10.624950330909476
+                  y: 3.8554094195964228
+                }
+                point {
+                  x: 11.624948437625269
+                  y: 3.8573553293657876
+                }
+                point {
+                  x: 12.624946544341061
+                  y: 3.859301239135152
+                }
+                point {
+                  x: 13.624944651056852
+                  y: 3.8612471489045168
+                }
+                point {
+                  x: 14.624942757772645
+                  y: 3.8631930586738812
+                }
+                point {
+                  x: 15.624940864488439
+                  y: 3.865138968443246
+                }
+                point {
+                  x: 16.624938971204234
+                  y: 3.8670848782126104
+                }
+                point {
+                  x: 17.624937077920027
+                  y: 3.8690307879819752
+                }
+                point {
+                  x: 18.624935184635817
+                  y: 3.8709766977513396
+                }
+                point {
+                  x: 19.62493329135161
+                  y: 3.8729226075207039
+                }
+                point {
+                  x: 20.6249313980674
+                  y: 3.8748685172900688
+                }
+                point {
+                  x: 21.624929504783193
+                  y: 3.8768144270594331
+                }
+                point {
+                  x: 22.624927611498986
+                  y: 3.8787603368287979
+                }
+                point {
+                  x: 23.624925718214779
+                  y: 3.8807062465981623
+                }
+                point {
+                  x: 24.624923824930573
+                  y: 3.8826521563675271
+                }
+                point {
+                  x: 25.624921931646366
+                  y: 3.8845980661368915
+                }
+                point {
+                  x: 26.624920038362156
+                  y: 3.8865439759062563
+                }
+                point {
+                  x: 27.624918145077949
+                  y: 3.8884898856756207
+                }
+                point {
+                  x: 28.624916251793742
+                  y: 3.8904357954449855
+                }
+                point {
+                  x: 29.624914358509535
+                  y: 3.89238170521435
+                }
+                point {
+                  x: 30.624912465225329
+                  y: 3.8943276149837143
+                }
+                point {
+                  x: 31.624910571941118
+                  y: 3.8962735247530791
+                }
+                point {
+                  x: 32.624908678656908
+                  y: 3.8982194345224439
+                }
+                point {
+                  x: 33.6249067853727
+                  y: 3.9001653442918083
+                }
+                point {
+                  x: 34.624904892088495
+                  y: 3.9021112540611727
+                }
+                point {
+                  x: 35.624902998804281
+                  y: 3.9040571638305375
+                }
+                point {
+                  x: 36.624901105520074
+                  y: 3.9060030735999018
+                }
+                point {
+                  x: 37.624899212235867
+                  y: 3.9079489833692667
+                }
+                point {
+                  x: 38.62489731895166
+                  y: 3.909894893138631
+                }
+                point {
+                  x: 39.624895425667454
+                  y: 3.9118408029079959
+                }
+                point {
+                  x: 40.624893532383247
+                  y: 3.9137867126773602
+                }
+                point {
+                  x: 41.62489163909904
+                  y: 3.915732622446725
+                }
+                point {
+                  x: 42.624889745814833
+                  y: 3.9176785322160894
+                }
+                point {
+                  x: 43.624887852530627
+                  y: 3.9196244419854542
+                }
+                point {
+                  x: 44.62488595924642
+                  y: 3.9215703517548186
+                }
+                point {
+                  x: 45.624884065962213
+                  y: 3.923516261524183
+                }
+                point {
+                  x: 46.624882172678006
+                  y: 3.9254621712935478
+                }
+                point {
+                  x: 47.624880279393793
+                  y: 3.9274080810629122
+                }
+                point {
+                  x: 48.624878386109586
+                  y: 3.929353990832277
+                }
+                point {
+                  x: 49.624876492825379
+                  y: 3.9312999006016414
+                }
+                point {
+                  x: 50.624874599541172
+                  y: 3.9332458103710062
+                }
+                point {
+                  x: 51.624872706256966
+                  y: 3.9351917201403706
+                }
+                point {
+                  x: 52.624870812972759
+                  y: 3.9371376299097354
+                }
+                point {
+                  x: 53.624868919688552
+                  y: 3.9390835396790997
+                }
+                point {
+                  x: 54.624867026404345
+                  y: 3.9410294494484646
+                }
+                point {
+                  x: 55.624865133120139
+                  y: 3.9429753592178289
+                }
+                point {
+                  x: 56.624863239835925
+                  y: 3.9449212689871933
+                }
+                point {
+                  x: 57.624861346551718
+                  y: 3.9468671787565581
+                }
+                point {
+                  x: 58.624859453267511
+                  y: 3.9488130885259229
+                }
+                point {
+                  x: 59.624857559983305
+                  y: 3.9507589982952873
+                }
+                point {
+                  x: 60.6248556666991
+                  y: 3.9527049080646517
+                }
+                point {
+                  x: 61.624853773414891
+                  y: 3.9546508178340165
+                }
+                point {
+                  x: 62.624851880130684
+                  y: 3.9565967276033809
+                }
+                point {
+                  x: 63.624849986846478
+                  y: 3.9585426373727457
+                }
+                point {
+                  x: 64.624848093562278
+                  y: 3.96048854714211
+                }
+                point {
+                  x: 65.624846200278057
+                  y: 3.9624344569114749
+                }
+                point {
+                  x: 66.62484430699385
+                  y: 3.9643803666808393
+                }
+                point {
+                  x: 67.624842413709644
+                  y: 3.9663262764502041
+                }
+                point {
+                  x: 68.624840520425437
+                  y: 3.9682721862195685
+                }
+                point {
+                  x: 69.62483862714123
+                  y: 3.9702180959889333
+                }
+                point {
+                  x: 70.624836733857023
+                  y: 3.9721640057582976
+                }
+                point {
+                  x: 71.624834840572817
+                  y: 3.974109915527662
+                }
+                point {
+                  x: 72.62483294728861
+                  y: 3.9760558252970268
+                }
+                point {
+                  x: 73.6248310540044
+                  y: 3.9780017350663917
+                }
+                point {
+                  x: 74.6248291607202
+                  y: 3.979947644835756
+                }
+                point {
+                  x: 75.62482726743599
+                  y: 3.9818935546051204
+                }
+                point {
+                  x: 76.624825374151783
+                  y: 3.9838394643744852
+                }
+                point {
+                  x: 77.624823480867576
+                  y: 3.9857853741438496
+                }
+                point {
+                  x: 78.624821587583369
+                  y: 3.9877312839132144
+                }
+                point {
+                  x: 79.624819694299163
+                  y: 3.9896771936825788
+                }
+                point {
+                  x: 80.624817801014956
+                  y: 3.9916231034519436
+                }
+                point {
+                  x: 81.624815907730749
+                  y: 3.993569013221308
+                }
+                point {
+                  x: 82.624814014446542
+                  y: 3.9955149229906723
+                }
+                point {
+                  x: 83.624812121162336
+                  y: 3.9974608327600372
+                }
+                point {
+                  x: 84.624810227878129
+                  y: 3.999406742529402
+                }
+                point {
+                  x: 85.624808334593922
+                  y: 4.0013526522987668
+                }
+                point {
+                  x: 86.624806441309715
+                  y: 4.0032985620681307
+                }
+                point {
+                  x: 87.624804548025509
+                  y: 4.0052444718374955
+                }
+                point {
+                  x: 88.624802654741288
+                  y: 4.00719038160686
+                }
+                point {
+                  x: 89.624800761457081
+                  y: 4.0091362913762243
+                }
+                point {
+                  x: 90.624798868172874
+                  y: 4.0110822011455891
+                }
+                point {
+                  x: 91.624796974888667
+                  y: 4.0130281109149539
+                }
+                point {
+                  x: 92.624795081604461
+                  y: 4.0149740206843187
+                }
+                point {
+                  x: 93.624793188320254
+                  y: 4.0169199304536827
+                }
+                point {
+                  x: 94.624791295036047
+                  y: 4.0188658402230475
+                }
+                point {
+                  x: 95.624789401751841
+                  y: 4.0208117499924123
+                }
+                point {
+                  x: 96.624787508467634
+                  y: 4.0227576597617762
+                }
+                point {
+                  x: 97.624785615183427
+                  y: 4.0247035695311411
+                }
+                point {
+                  x: 98.62478372189922
+                  y: 4.0266494793005059
+                }
+                point {
+                  x: 99.624781828615014
+                  y: 4.0285953890698707
+                }
+                point {
+                  x: 100.34318778992832
+                  y: 4.0299933448950878
+                }
+              }
+              s: 0
+              start_position {
+                x: 5.6249597973305141
+                y: 3.8456798707496
+                z: 0
+              }
+              length: 94.718407321462536
+            }
+          }
+          type: LEFT_BOUNDARY
+        }
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 5.645391849908842
+                  y: -6.6543002497662211
+                }
+                point {
+                  x: 6.6453899566246344
+                  y: -6.6523543399968563
+                }
+                point {
+                  x: 7.6453880633404268
+                  y: -6.6504084302274915
+                }
+                point {
+                  x: 8.6453861700562218
+                  y: -6.6484625204581276
+                }
+                point {
+                  x: 9.6453842767720133
+                  y: -6.6465166106887628
+                }
+                point {
+                  x: 10.645382383487807
+                  y: -6.6445707009193988
+                }
+                point {
+                  x: 11.6453804902036
+                  y: -6.642624791150034
+                }
+                point {
+                  x: 12.645378596919391
+                  y: -6.6406788813806692
+                }
+                point {
+                  x: 13.645376703635183
+                  y: -6.6387329716113044
+                }
+                point {
+                  x: 14.645374810350976
+                  y: -6.63678706184194
+                }
+                point {
+                  x: 15.645372917066769
+                  y: -6.6348411520725747
+                }
+                point {
+                  x: 16.645371023782559
+                  y: -6.6328952423032108
+                }
+                point {
+                  x: 17.645369130498352
+                  y: -6.630949332533846
+                }
+                point {
+                  x: 18.645367237214142
+                  y: -6.6290034227644821
+                }
+                point {
+                  x: 19.645365343929935
+                  y: -6.6270575129951172
+                }
+                point {
+                  x: 20.645363450645725
+                  y: -6.6251116032257524
+                }
+                point {
+                  x: 21.645361557361518
+                  y: -6.6231656934563876
+                }
+                point {
+                  x: 22.645359664077311
+                  y: -6.6212197836870228
+                }
+                point {
+                  x: 23.645357770793105
+                  y: -6.6192738739176589
+                }
+                point {
+                  x: 24.645355877508898
+                  y: -6.6173279641482941
+                }
+                point {
+                  x: 25.645353984224691
+                  y: -6.61538205437893
+                }
+                point {
+                  x: 26.645352090940481
+                  y: -6.6134361446095653
+                }
+                point {
+                  x: 27.645350197656274
+                  y: -6.6114902348402005
+                }
+                point {
+                  x: 28.645348304372067
+                  y: -6.6095443250708357
+                }
+                point {
+                  x: 29.645346411087861
+                  y: -6.6075984153014709
+                }
+                point {
+                  x: 30.645344517803654
+                  y: -6.6056525055321069
+                }
+                point {
+                  x: 31.645342624519444
+                  y: -6.6037065957627421
+                }
+                point {
+                  x: 32.645340731235244
+                  y: -6.6017606859933773
+                }
+                point {
+                  x: 33.645338837951037
+                  y: -6.5998147762240134
+                }
+                point {
+                  x: 34.64533694466683
+                  y: -6.5978688664546485
+                }
+                point {
+                  x: 35.645335051382617
+                  y: -6.5959229566852837
+                }
+                point {
+                  x: 36.64533315809841
+                  y: -6.5939770469159189
+                }
+                point {
+                  x: 37.6453312648142
+                  y: -6.5920311371465541
+                }
+                point {
+                  x: 38.645329371529996
+                  y: -6.59008522737719
+                }
+                point {
+                  x: 39.64532747824579
+                  y: -6.5881393176078253
+                }
+                point {
+                  x: 40.645325584961583
+                  y: -6.5861934078384614
+                }
+                point {
+                  x: 41.645323691677376
+                  y: -6.5842474980690966
+                }
+                point {
+                  x: 42.645321798393169
+                  y: -6.5823015882997318
+                }
+                point {
+                  x: 43.645319905108963
+                  y: -6.580355678530367
+                }
+                point {
+                  x: 44.645318011824756
+                  y: -6.5784097687610021
+                }
+                point {
+                  x: 45.645316118540549
+                  y: -6.5764638589916382
+                }
+                point {
+                  x: 46.645314225256342
+                  y: -6.5745179492222734
+                }
+                point {
+                  x: 47.645312331972129
+                  y: -6.5725720394529095
+                }
+                point {
+                  x: 48.645310438687922
+                  y: -6.5706261296835446
+                }
+                point {
+                  x: 49.645308545403715
+                  y: -6.56868021991418
+                }
+                point {
+                  x: 50.645306652119508
+                  y: -6.566734310144815
+                }
+                point {
+                  x: 51.6453047588353
+                  y: -6.56478840037545
+                }
+                point {
+                  x: 52.645302865551095
+                  y: -6.5628424906060854
+                }
+                point {
+                  x: 53.645300972266888
+                  y: -6.5608965808367214
+                }
+                point {
+                  x: 54.645299078982681
+                  y: -6.5589506710673566
+                }
+                point {
+                  x: 55.645297185698475
+                  y: -6.5570047612979927
+                }
+                point {
+                  x: 56.645295292414261
+                  y: -6.5550588515286279
+                }
+                point {
+                  x: 57.645293399130054
+                  y: -6.5531129417592631
+                }
+                point {
+                  x: 58.645291505845847
+                  y: -6.5511670319898982
+                }
+                point {
+                  x: 59.645289612561641
+                  y: -6.5492211222205334
+                }
+                point {
+                  x: 60.645287719277434
+                  y: -6.5472752124511695
+                }
+                point {
+                  x: 61.645285825993227
+                  y: -6.5453293026818047
+                }
+                point {
+                  x: 62.64528393270902
+                  y: -6.5433833929124408
+                }
+                point {
+                  x: 63.645282039424814
+                  y: -6.5414374831430759
+                }
+                point {
+                  x: 64.645280146140593
+                  y: -6.5394915733737111
+                }
+                point {
+                  x: 65.645278252856372
+                  y: -6.5375456636043463
+                }
+                point {
+                  x: 66.645276359572165
+                  y: -6.5355997538349815
+                }
+                point {
+                  x: 67.645274466287958
+                  y: -6.5336538440656167
+                }
+                point {
+                  x: 68.645272573003751
+                  y: -6.5317079342962527
+                }
+                point {
+                  x: 69.645270679719545
+                  y: -6.5297620245268879
+                }
+                point {
+                  x: 70.645268786435338
+                  y: -6.527816114757524
+                }
+                point {
+                  x: 71.645266893151131
+                  y: -6.5258702049881592
+                }
+                point {
+                  x: 72.645264999866924
+                  y: -6.5239242952187944
+                }
+                point {
+                  x: 73.645263106582718
+                  y: -6.5219783854494295
+                }
+                point {
+                  x: 74.645261213298511
+                  y: -6.5200324756800647
+                }
+                point {
+                  x: 75.6452593200143
+                  y: -6.5180865659107008
+                }
+                point {
+                  x: 76.6452574267301
+                  y: -6.516140656141336
+                }
+                point {
+                  x: 77.645255533445891
+                  y: -6.514194746371972
+                }
+                point {
+                  x: 78.645253640161684
+                  y: -6.5122488366026072
+                }
+                point {
+                  x: 79.645251746877477
+                  y: -6.5103029268332424
+                }
+                point {
+                  x: 80.64524985359327
+                  y: -6.5083570170638776
+                }
+                point {
+                  x: 81.645247960309064
+                  y: -6.5064111072945128
+                }
+                point {
+                  x: 82.645246067024857
+                  y: -6.5044651975251488
+                }
+                point {
+                  x: 83.64524417374065
+                  y: -6.502519287755784
+                }
+                point {
+                  x: 84.645242280456443
+                  y: -6.5005733779864192
+                }
+                point {
+                  x: 85.645240387172237
+                  y: -6.4986274682170544
+                }
+                point {
+                  x: 86.64523849388803
+                  y: -6.4966815584476905
+                }
+                point {
+                  x: 87.645236600603823
+                  y: -6.4947356486783256
+                }
+                point {
+                  x: 88.6452347073196
+                  y: -6.4927897389089608
+                }
+                point {
+                  x: 89.6452328140354
+                  y: -6.4908438291395969
+                }
+                point {
+                  x: 90.645230920751189
+                  y: -6.4888979193702321
+                }
+                point {
+                  x: 91.645229027466982
+                  y: -6.4869520096008673
+                }
+                point {
+                  x: 92.645227134182775
+                  y: -6.4850060998315024
+                }
+                point {
+                  x: 93.645225240898569
+                  y: -6.4830601900621385
+                }
+                point {
+                  x: 94.645223347614362
+                  y: -6.4811142802927737
+                }
+                point {
+                  x: 95.645221454330155
+                  y: -6.4791683705234089
+                }
+                point {
+                  x: 96.645219561045948
+                  y: -6.477222460754045
+                }
+                point {
+                  x: 97.645217667761742
+                  y: -6.47527655098468
+                }
+                point {
+                  x: 98.645215774477535
+                  y: -6.4733306412153153
+                }
+                point {
+                  x: 99.645213881193328
+                  y: -6.4713847314459505
+                }
+                point {
+                  x: 100.36361984250664
+                  y: -6.4699867756207334
+                }
+              }
+              s: 0
+              start_position {
+                x: 5.645391849908842
+                y: -6.6543002497662211
+                z: 0
+              }
+              length: 94.718407321462536
+            }
+          }
+          type: RIGHT_BOUNDARY
+        }
+      }
+    }
+  }
+}
+road {
+  id {
+    id: "2"
+  }
+  section {
+    id {
+      id: "0"
+    }
+    lane_id {
+      id: "road_2_lane_0_-1"
+    }
+    lane_id {
+      id: "road_2_lane_0_-2"
+    }
+    boundary {
+      outer_polygon {
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: -3.8499999896806516
+                  y: -79.920172846326309
+                }
+                point {
+                  x: -3.8500498975037947
+                  y: -78.9201728475717
+                }
+                point {
+                  x: -3.8500998053269377
+                  y: -77.9201728488171
+                }
+                point {
+                  x: -3.8501497131500813
+                  y: -76.9201728500625
+                }
+                point {
+                  x: -3.8501996209732243
+                  y: -75.9201728513079
+                }
+                point {
+                  x: -3.8502495287963674
+                  y: -74.920172852553293
+                }
+                point {
+                  x: -3.8502994366195105
+                  y: -73.92017285379869
+                }
+                point {
+                  x: -3.8503493444426535
+                  y: -72.920172855044072
+                }
+                point {
+                  x: -3.850399252265797
+                  y: -71.920172856289469
+                }
+                point {
+                  x: -3.85044916008894
+                  y: -70.920172857534865
+                }
+                point {
+                  x: -3.8504990679120832
+                  y: -69.920172858780262
+                }
+                point {
+                  x: -3.8505489757352263
+                  y: -68.920172860025659
+                }
+                point {
+                  x: -3.8505988835583693
+                  y: -67.920172861271055
+                }
+                point {
+                  x: -3.8506487913815128
+                  y: -66.920172862516452
+                }
+                point {
+                  x: -3.8506986992046559
+                  y: -65.920172863761849
+                }
+                point {
+                  x: -3.850748607027799
+                  y: -64.920172865007245
+                }
+                point {
+                  x: -3.850798514850942
+                  y: -63.920172866252642
+                }
+                point {
+                  x: -3.8508484226740851
+                  y: -62.920172867498039
+                }
+                point {
+                  x: -3.8508983304972286
+                  y: -61.920172868743435
+                }
+                point {
+                  x: -3.8509482383203717
+                  y: -60.920172869988825
+                }
+                point {
+                  x: -3.8509981461435148
+                  y: -59.920172871234222
+                }
+                point {
+                  x: -3.8510480539666578
+                  y: -58.920172872479618
+                }
+                point {
+                  x: -3.8510979617898013
+                  y: -57.920172873725015
+                }
+                point {
+                  x: -3.8511478696129444
+                  y: -56.920172874970412
+                }
+                point {
+                  x: -3.8511977774360875
+                  y: -55.920172876215808
+                }
+                point {
+                  x: -3.8512476852592306
+                  y: -54.920172877461205
+                }
+                point {
+                  x: -3.8512975930823736
+                  y: -53.9201728787066
+                }
+                point {
+                  x: -3.8513475009055171
+                  y: -52.920172879952
+                }
+                point {
+                  x: -3.85139740872866
+                  y: -51.920172881197388
+                }
+                point {
+                  x: -3.8514473165518033
+                  y: -50.920172882442785
+                }
+                point {
+                  x: -3.8514972243749463
+                  y: -49.920172883688181
+                }
+                point {
+                  x: -3.85154713219809
+                  y: -48.920172884933571
+                }
+                point {
+                  x: -3.8515970400212329
+                  y: -47.920172886178968
+                }
+                point {
+                  x: -3.851646947844376
+                  y: -46.920172887424364
+                }
+                point {
+                  x: -3.8516968556675191
+                  y: -45.920172888669761
+                }
+                point {
+                  x: -3.8517467634906621
+                  y: -44.920172889915158
+                }
+                point {
+                  x: -3.8517966713138057
+                  y: -43.920172891160554
+                }
+                point {
+                  x: -3.8518465791369487
+                  y: -42.920172892405951
+                }
+                point {
+                  x: -3.8518964869600918
+                  y: -41.92017289365134
+                }
+                point {
+                  x: -3.8519463947832349
+                  y: -40.920172894896737
+                }
+                point {
+                  x: -3.8519963026063779
+                  y: -39.920172896142134
+                }
+                point {
+                  x: -3.8520462104295214
+                  y: -38.92017289738753
+                }
+                point {
+                  x: -3.8520961182526645
+                  y: -37.920172898632927
+                }
+                point {
+                  x: -3.8521460260758076
+                  y: -36.920172899878324
+                }
+                point {
+                  x: -3.8521959338989507
+                  y: -35.920172901123713
+                }
+                point {
+                  x: -3.8522458417220937
+                  y: -34.92017290236911
+                }
+                point {
+                  x: -3.8522957495452372
+                  y: -33.920172903614507
+                }
+                point {
+                  x: -3.8523456573683803
+                  y: -32.9201729048599
+                }
+                point {
+                  x: -3.8523955651915234
+                  y: -31.920172906105297
+                }
+                point {
+                  x: -3.8524454730146664
+                  y: -30.920172907350693
+                }
+                point {
+                  x: -3.8524953808378095
+                  y: -29.920172908596083
+                }
+                point {
+                  x: -3.852545288660953
+                  y: -28.920172909841479
+                }
+                point {
+                  x: -3.8525951964840961
+                  y: -27.920172911086876
+                }
+                point {
+                  x: -3.8526451043072392
+                  y: -26.920172912332273
+                }
+                point {
+                  x: -3.8526950121303822
+                  y: -25.92017291357767
+                }
+                point {
+                  x: -3.8527449199535253
+                  y: -24.920172914823066
+                }
+                point {
+                  x: -3.8527948277766688
+                  y: -23.920172916068456
+                }
+                point {
+                  x: -3.8528447355998119
+                  y: -22.920172917313852
+                }
+                point {
+                  x: -3.852894643422955
+                  y: -21.920172918559249
+                }
+                point {
+                  x: -3.852944551246098
+                  y: -20.920172919804646
+                }
+                point {
+                  x: -3.8529944590692411
+                  y: -19.920172921050042
+                }
+                point {
+                  x: -3.8530443668923846
+                  y: -18.920172922295439
+                }
+                point {
+                  x: -3.8530942747155277
+                  y: -17.920172923540829
+                }
+                point {
+                  x: -3.8531441825386707
+                  y: -16.920172924786225
+                }
+                point {
+                  x: -3.8531940903618138
+                  y: -15.920172926031622
+                }
+                point {
+                  x: -3.8532439981849569
+                  y: -14.920172927277012
+                }
+                point {
+                  x: -3.8532939060081004
+                  y: -13.920172928522408
+                }
+                point {
+                  x: -3.8533438138312435
+                  y: -12.920172929767805
+                }
+                point {
+                  x: -3.8533937216543865
+                  y: -11.920172931013202
+                }
+                point {
+                  x: -3.8534436294775296
+                  y: -10.920172932258598
+                }
+                point {
+                  x: -3.8534935373006731
+                  y: -9.920172933503995
+                }
+                point {
+                  x: -3.8535307904823353
+                  y: -9.1737332118384423
+                }
+              }
+              s: 0
+              start_position {
+                x: -3.8499999896806516
+                y: -79.920172846326309
+                z: 0
+              }
+              length: 70.746439722595142
+            }
+          }
+          type: LEFT_BOUNDARY
+        }
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 3.1500000016015806
+                  y: -79.919823491564316
+                }
+                point {
+                  x: 3.1499500937784375
+                  y: -78.919823492809712
+                }
+                point {
+                  x: 3.1499001859552944
+                  y: -77.919823494055109
+                }
+                point {
+                  x: 3.1498502781321509
+                  y: -76.9198234953005
+                }
+                point {
+                  x: 3.1498003703090078
+                  y: -75.9198234965459
+                }
+                point {
+                  x: 3.1497504624858648
+                  y: -74.9198234977913
+                }
+                point {
+                  x: 3.1497005546627217
+                  y: -73.9198234990367
+                }
+                point {
+                  x: 3.1496506468395786
+                  y: -72.919823500282078
+                }
+                point {
+                  x: 3.1496007390164351
+                  y: -71.919823501527475
+                }
+                point {
+                  x: 3.149550831193292
+                  y: -70.919823502772871
+                }
+                point {
+                  x: 3.149500923370149
+                  y: -69.919823504018268
+                }
+                point {
+                  x: 3.1494510155470059
+                  y: -68.919823505263665
+                }
+                point {
+                  x: 3.1494011077238628
+                  y: -67.919823506509061
+                }
+                point {
+                  x: 3.1493511999007193
+                  y: -66.919823507754458
+                }
+                point {
+                  x: 3.1493012920775763
+                  y: -65.919823508999855
+                }
+                point {
+                  x: 3.1492513842544332
+                  y: -64.919823510245251
+                }
+                point {
+                  x: 3.14920147643129
+                  y: -63.919823511490634
+                }
+                point {
+                  x: 3.149151568608147
+                  y: -62.919823512736031
+                }
+                point {
+                  x: 3.1491016607850035
+                  y: -61.919823513981427
+                }
+                point {
+                  x: 3.1490517529618605
+                  y: -60.919823515226817
+                }
+                point {
+                  x: 3.1490018451387174
+                  y: -59.919823516472213
+                }
+                point {
+                  x: 3.1489519373155743
+                  y: -58.91982351771761
+                }
+                point {
+                  x: 3.1489020294924308
+                  y: -57.919823518963007
+                }
+                point {
+                  x: 3.1488521216692877
+                  y: -56.9198235202084
+                }
+                point {
+                  x: 3.1488022138461447
+                  y: -55.9198235214538
+                }
+                point {
+                  x: 3.1487523060230016
+                  y: -54.9198235226992
+                }
+                point {
+                  x: 3.1487023981998585
+                  y: -53.919823523944594
+                }
+                point {
+                  x: 3.148652490376715
+                  y: -52.91982352518999
+                }
+                point {
+                  x: 3.1486025825535719
+                  y: -51.91982352643538
+                }
+                point {
+                  x: 3.1485526747304289
+                  y: -50.919823527680776
+                }
+                point {
+                  x: 3.1485027669072858
+                  y: -49.919823528926173
+                }
+                point {
+                  x: 3.1484528590841423
+                  y: -48.919823530171563
+                }
+                point {
+                  x: 3.1484029512609992
+                  y: -47.919823531416959
+                }
+                point {
+                  x: 3.1483530434378562
+                  y: -46.919823532662356
+                }
+                point {
+                  x: 3.1483031356147131
+                  y: -45.919823533907753
+                }
+                point {
+                  x: 3.14825322779157
+                  y: -44.919823535153149
+                }
+                point {
+                  x: 3.1482033199684265
+                  y: -43.919823536398546
+                }
+                point {
+                  x: 3.1481534121452834
+                  y: -42.919823537643943
+                }
+                point {
+                  x: 3.1481035043221404
+                  y: -41.919823538889332
+                }
+                point {
+                  x: 3.1480535964989973
+                  y: -40.919823540134729
+                }
+                point {
+                  x: 3.1480036886758542
+                  y: -39.919823541380126
+                }
+                point {
+                  x: 3.1479537808527107
+                  y: -38.919823542625522
+                }
+                point {
+                  x: 3.1479038730295676
+                  y: -37.919823543870919
+                }
+                point {
+                  x: 3.1478539652064246
+                  y: -36.919823545116316
+                }
+                point {
+                  x: 3.1478040573832815
+                  y: -35.919823546361705
+                }
+                point {
+                  x: 3.1477541495601384
+                  y: -34.9198235476071
+                }
+                point {
+                  x: 3.1477042417369949
+                  y: -33.9198235488525
+                }
+                point {
+                  x: 3.1476543339138519
+                  y: -32.919823550097895
+                }
+                point {
+                  x: 3.1476044260907088
+                  y: -31.919823551343296
+                }
+                point {
+                  x: 3.1475545182675657
+                  y: -30.919823552588692
+                }
+                point {
+                  x: 3.1475046104444226
+                  y: -29.919823553834082
+                }
+                point {
+                  x: 3.1474547026212791
+                  y: -28.919823555079478
+                }
+                point {
+                  x: 3.1474047947981361
+                  y: -27.919823556324875
+                }
+                point {
+                  x: 3.147354886974993
+                  y: -26.919823557570272
+                }
+                point {
+                  x: 3.14730497915185
+                  y: -25.919823558815668
+                }
+                point {
+                  x: 3.1472550713287069
+                  y: -24.919823560061065
+                }
+                point {
+                  x: 3.1472051635055633
+                  y: -23.919823561306455
+                }
+                point {
+                  x: 3.1471552556824203
+                  y: -22.919823562551851
+                }
+                point {
+                  x: 3.1471053478592772
+                  y: -21.919823563797248
+                }
+                point {
+                  x: 3.1470554400361341
+                  y: -20.919823565042645
+                }
+                point {
+                  x: 3.1470055322129911
+                  y: -19.919823566288041
+                }
+                point {
+                  x: 3.1469556243898476
+                  y: -18.919823567533438
+                }
+                point {
+                  x: 3.1469057165667045
+                  y: -17.919823568778828
+                }
+                point {
+                  x: 3.1468558087435614
+                  y: -16.919823570024224
+                }
+                point {
+                  x: 3.1468059009204183
+                  y: -15.919823571269621
+                }
+                point {
+                  x: 3.1467559930972753
+                  y: -14.919823572515011
+                }
+                point {
+                  x: 3.1467060852741318
+                  y: -13.919823573760407
+                }
+                point {
+                  x: 3.1466561774509887
+                  y: -12.919823575005804
+                }
+                point {
+                  x: 3.1466062696278456
+                  y: -11.9198235762512
+                }
+                point {
+                  x: 3.1465563618047026
+                  y: -10.919823577496597
+                }
+                point {
+                  x: 3.146506453981559
+                  y: -9.9198235787419939
+                }
+                point {
+                  x: 3.1464692007998969
+                  y: -9.1733838570764412
+                }
+              }
+              s: 0
+              start_position {
+                x: 3.1500000016015806
+                y: -79.919823491564316
+                z: 0
+              }
+              length: 70.746439722595156
+            }
+          }
+          type: RIGHT_BOUNDARY
+        }
+      }
+    }
+  }
+}
+road {
+  id {
+    id: "4"
+  }
+  section {
+    id {
+      id: "0"
+    }
+    lane_id {
+      id: "road_4_lane_0_-1"
+    }
+    lane_id {
+      id: "road_4_lane_0_-2"
+    }
+    lane_id {
+      id: "road_4_lane_0_-3"
+    }
+    boundary {
+      outer_polygon {
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: -5.8740839557143731
+                  y: 3.8233037268077994
+                }
+                point {
+                  x: -4.8740858489985808
+                  y: 3.8252496365771638
+                }
+                point {
+                  x: -3.8740877422827884
+                  y: 3.8271955463465286
+                }
+                point {
+                  x: -2.8740896355669956
+                  y: 3.829141456115893
+                }
+                point {
+                  x: -1.8740915288512032
+                  y: 3.8310873658852578
+                }
+                point {
+                  x: -0.87409342213541041
+                  y: 3.8330332756546222
+                }
+                point {
+                  x: 0.1259046845803819
+                  y: 3.834979185423987
+                }
+                point {
+                  x: 1.1259027912961743
+                  y: 3.8369250951933513
+                }
+                point {
+                  x: 2.1259008980119667
+                  y: 3.8388710049627157
+                }
+                point {
+                  x: 3.1258990047277591
+                  y: 3.8408169147320805
+                }
+                point {
+                  x: 4.1258971114435523
+                  y: 3.8427628245014449
+                }
+                point {
+                  x: 5.1258952181593438
+                  y: 3.8447087342708097
+                }
+                point {
+                  x: 5.6249597973305105
+                  y: 3.8456798707496
+                }
+              }
+              s: 0
+              start_position {
+                x: -5.8740839557143731
+                y: 3.8233037268077994
+                z: 0
+              }
+              length: 11.499065524044042
+            }
+          }
+          type: LEFT_BOUNDARY
+        }
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: -5.8536519031360452
+                  y: -6.6766763937080214
+                }
+                point {
+                  x: -4.8536537964202529
+                  y: -6.6747304839386574
+                }
+                point {
+                  x: -3.8536556897044605
+                  y: -6.6727845741692926
+                }
+                point {
+                  x: -2.8536575829886677
+                  y: -6.6708386643999287
+                }
+                point {
+                  x: -1.8536594762728753
+                  y: -6.6688927546305639
+                }
+                point {
+                  x: -0.85366136955708249
+                  y: -6.666946844861199
+                }
+                point {
+                  x: 0.14633673715870998
+                  y: -6.6650009350918342
+                }
+                point {
+                  x: 1.1463348438745022
+                  y: -6.6630550253224694
+                }
+                point {
+                  x: 2.1463329505902946
+                  y: -6.6611091155531055
+                }
+                point {
+                  x: 3.146331057306087
+                  y: -6.6591632057837407
+                }
+                point {
+                  x: 4.14632916402188
+                  y: -6.6572172960143767
+                }
+                point {
+                  x: 5.1463272707376717
+                  y: -6.6552713862450119
+                }
+                point {
+                  x: 5.6453918499088385
+                  y: -6.6543002497662211
+                }
+              }
+              s: 0
+              start_position {
+                x: -5.8536519031360452
+                y: -6.6766763937080214
+                z: 0
+              }
+              length: 11.499065524044042
+            }
+          }
+          type: RIGHT_BOUNDARY
+        }
+      }
+    }
+  }
+  junction_id {
+    id: "3"
+  }
+}
+road {
+  id {
+    id: "6"
+  }
+  section {
+    id {
+      id: "0"
+    }
+    lane_id {
+      id: "road_6_lane_0_-1"
+    }
+    boundary {
+      outer_polygon {
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: -0.35353079484121924
+                  y: -9.1735585344574417
+                }
+                point {
+                  x: -0.35355579609654536
+                  y: -8.6726099111652619
+                }
+                point {
+                  x: -0.35355579609655768
+                  y: -8.672609911165253
+                }
+                point {
+                  x: -0.35356058812272334
+                  y: -8.5765923760796685
+                }
+                point {
+                  x: -0.35356058812272351
+                  y: -8.57659237607967
+                }
+                point {
+                  x: -0.26179476150439751
+                  y: -7.5822301341195306
+                }
+                point {
+                  x: 0.010498839307672203
+                  y: -6.6214838460040157
+                }
+                point {
+                  x: 0.45411239829053984
+                  y: -5.7268418810496016
+                }
+                point {
+                  x: 1.0540447842232878
+                  y: -4.9285572404107008
+                }
+                point {
+                  x: 1.2250967253569309
+                  y: -4.7483825491829865
+                }
+                point {
+                  x: 1.225096725356932
+                  y: -4.748382549182983
+                }
+                point {
+                  x: 1.9914982516527533
+                  y: -4.1082479385342339
+                }
+                point {
+                  x: 2.8626923433208833
+                  y: -3.6202269616269582
+                }
+                point {
+                  x: 3.8088686740498958
+                  y: -3.3010186120695386
+                }
+                point {
+                  x: 4.7976511918934648
+                  y: -3.1615454904083329
+                }
+                point {
+                  x: 5.0435118421135527
+                  y: -3.1554648296635506
+                }
+                point {
+                  x: 5.0435118421135519
+                  y: -3.1554648296635519
+                }
+                point {
+                  x: 5.1393165033950146
+                  y: -3.1552784020842535
+                }
+                point {
+                  x: 5.1395291955302342
+                  y: -3.1552779882037436
+                }
+                point {
+                  x: 5.6385811657160554
+                  y: -3.1543068762609474
+                }
+              }
+              s: 0
+              start_position {
+                x: -0.35353079484121924
+                y: -9.1735585344574417
+                z: 0
+              }
+              length: 6.9331568033781483
+            }
+          }
+          type: LEFT_BOUNDARY
+        }
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 3.1464692007998969
+                  y: -9.1733838570764412
+                }
+                point {
+                  x: 3.1464441995445709
+                  y: -8.6724352337842614
+                }
+                point {
+                  x: 3.1464441995445585
+                  y: -8.6724352337842525
+                }
+                point {
+                  x: 3.1464394075183928
+                  y: -8.576417698698668
+                }
+                point {
+                  x: 3.1464394075183924
+                  y: -8.576417698698668
+                }
+                point {
+                  x: 3.1790596334555214
+                  y: -8.2229492868573058
+                }
+                point {
+                  x: 3.2758525149348916
+                  y: -7.8814304214856143
+                }
+                point {
+                  x: 3.4335449267624671
+                  y: -7.5634098237850136
+                }
+                point {
+                  x: 3.6468043796252689
+                  y: -7.2796416030933662
+                }
+                point {
+                  x: 3.7076086372926822
+                  y: -7.2155944588285887
+                }
+                point {
+                  x: 3.7076086372926831
+                  y: -7.2155944588285861
+                }
+                point {
+                  x: 3.9771073540253838
+                  y: -6.9904964518611052
+                }
+                point {
+                  x: 4.2834555040146469
+                  y: -6.818887937913046
+                }
+                point {
+                  x: 4.6161705341722206
+                  y: -6.7066409790742885
+                }
+                point {
+                  x: 4.9638676753489905
+                  y: -6.6575964169006348
+                }
+                point {
+                  x: 5.0503225263063287
+                  y: -6.6554582031688243
+                }
+                point {
+                  x: 5.0503225263063269
+                  y: -6.6554582031688252
+                }
+                point {
+                  x: 5.14612718758779
+                  y: -6.6552717755895276
+                }
+                point {
+                  x: 5.1463398797230093
+                  y: -6.6552713617090173
+                }
+                point {
+                  x: 5.6453918499088305
+                  y: -6.6543002497662211
+                }
+              }
+              s: 0
+              start_position {
+                x: 3.1464692007998969
+                y: -9.1733838570764412
+                z: 0
+              }
+              length: 6.9331568033781483
+            }
+          }
+          type: RIGHT_BOUNDARY
+        }
+      }
+    }
+  }
+  junction_id {
+    id: "3"
+  }
+}
+road {
+  id {
+    id: "9"
+  }
+  section {
+    id {
+      id: "0"
+    }
+    lane_id {
+      id: "road_9_lane_0_-1"
+    }
+    boundary {
+      outer_polygon {
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: -3.8535307904823473
+                  y: -9.173733211838428
+                }
+                point {
+                  x: -3.8535360181367428
+                  y: -9.0689870205699634
+                }
+                point {
+                  x: -3.8535360181367428
+                  y: -9.0689870205699634
+                }
+                point {
+                  x: -3.7196906833135075
+                  y: -7.4857888449864625
+                }
+                point {
+                  x: -3.3218004614608296
+                  y: -5.94757091238429
+                }
+                point {
+                  x: -2.6711731711639728
+                  y: -4.49804852002678
+                }
+                point {
+                  x: -1.7862992777855697
+                  y: -3.1784162873035013
+                }
+                point {
+                  x: -1.1142944445304945
+                  y: -2.4254464801565865
+                }
+                point {
+                  x: -1.1142944445304921
+                  y: -2.4254464801565838
+                }
+                point {
+                  x: 0.09993783892017527
+                  y: -1.3950653897047656
+                }
+                point {
+                  x: 1.470852856582729
+                  y: -0.58473382541655283
+                }
+                point {
+                  x: 2.9590043820780556
+                  y: -0.0177679826178605
+                }
+                point {
+                  x: 4.5215728669988469
+                  y: 0.28951846301038353
+                }
+                point {
+                  x: 5.5270244884386841
+                  y: 0.345482670607157
+                }
+                point {
+                  x: 5.527024488438685
+                  y: 0.345482670607157
+                }
+                point {
+                  x: 5.6315384535780941
+                  y: 0.34568604573800377
+                }
+              }
+              s: 0
+              start_position {
+                x: -3.8535307904823473
+                y: -9.173733211838428
+                z: 0
+              }
+              length: 12.208306327031492
+            }
+          }
+          type: LEFT_BOUNDARY
+        }
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: -0.35353079484123118
+                  y: -9.1735585344574275
+                }
+                point {
+                  x: -0.35353602249562677
+                  y: -9.0688123431889629
+                }
+                point {
+                  x: -0.35353602249562677
+                  y: -9.0688123431889629
+                }
+                point {
+                  x: -0.26939537088782428
+                  y: -8.0735492188237572
+                }
+                point {
+                  x: -0.019265304126276472
+                  y: -7.1065625148427545
+                }
+                point {
+                  x: 0.38974562054805206
+                  y: -6.1953334550168364
+                }
+                point {
+                  x: 0.94601354036700336
+                  y: -5.3657586619122739
+                }
+                point {
+                  x: 1.3684632628646087
+                  y: -4.8924110454412624
+                }
+                point {
+                  x: 1.3684632628646103
+                  y: -4.8924110454412606
+                }
+                point {
+                  x: 2.1300181733372323
+                  y: -4.2461658501959656
+                }
+                point {
+                  x: 2.9898430007373151
+                  y: -3.737933619587742
+                }
+                point {
+                  x: 3.9231974479997396
+                  y: -3.3823380490050274
+                }
+                point {
+                  x: 4.9032255026479348
+                  y: -3.1896109202839638
+                }
+                point {
+                  x: 5.53383517263146
+                  y: -3.1545107028981167
+                }
+                point {
+                  x: 5.533835172631461
+                  y: -3.1545107028981167
+                }
+                point {
+                  x: 5.63834913777087
+                  y: -3.15430732776727
+                }
+              }
+              s: 0
+              start_position {
+                x: -0.35353079484123118
+                y: -9.1735585344574275
+                z: 0
+              }
+              length: 12.208306327031492
+            }
+          }
+          type: RIGHT_BOUNDARY
+        }
+      }
+    }
+  }
+  junction_id {
+    id: "3"
+  }
+}

@@ -1,0 +1,43 @@
+{
+    "ad_section": {
+        "adcs": [
+            {
+                "routing": [
+                    "road_0_lane_0_-3",
+                    "road_1_lane_0_-3"
+                ],
+                "start_s": 35,
+                "dest_s": 40,
+                "start_t": 2
+            },
+            {
+                "routing": [
+                    "road_2_lane_0_-1",
+                    "road_2_lane_0_-1"
+                ],
+                "start_s": 69,
+                "dest_s": 70,
+                "start_t": 0
+            },
+            {
+                "routing": [
+                    "road_2_lane_0_-2",
+                    "road_1_lane_0_-3"
+                ],
+                "start_s": 25,
+                "dest_s": 40,
+                "start_t": 0
+            }
+        ]
+    },
+    "pd_section": {
+        "pds": []
+    },
+    "tc_section": {
+        "initial": {},
+        "final": {},
+        "duration_g": 5,
+        "duration_y": 3,
+        "duration_b": 2
+    }
+}

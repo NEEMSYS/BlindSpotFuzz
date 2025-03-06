@@ -69,8 +69,8 @@ class ApolloRunner:
         """
         if self.__blindspot_angle_beta is None:
             self.__blindspot_angle_beta = beta
-        elif self.__blindspot_angle_beta < beta:
-            self.__blindspot_angle_beta = beta
+        else:
+            self.__blindspot_angle_beta += beta
 
     def set_min_distance(self, d: float):
         """

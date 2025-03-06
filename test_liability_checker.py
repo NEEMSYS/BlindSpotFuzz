@@ -66,7 +66,7 @@ def count_collision_types(record_file_path):
 
 
 if __name__ == '__main__':
-    map_dir = "./data/maps/borregas_ave_fix/base_map.bin"
+    map_dir = "./data/maps/tow02/base_map.bin"
     MapParser(map_dir)
 
     analyze_record_files()

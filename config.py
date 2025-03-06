@@ -14,7 +14,7 @@ APOLLO_VEHICLE_back_edge_to_center = 1.043
 """Length between the back edge and the center of default Apollo vehicle"""
 
 # DIRECTORIES =======================================
-APOLLO_ROOT = '/home/musa/Documents/apollofuzz/apollo'
+APOLLO_ROOT = '/home/musa/dt/apollo'
 """Root directory of Apollo 7.0"""
 DT_ROOT = Path(__file__).parent
 """Root directory of DoppelTest"""
@@ -22,6 +22,8 @@ RECORDS_DIR = f'{DT_ROOT}/data/records'
 """Desired directory to save record files"""
 LOG_DIR = f'{DT_ROOT}/data/Logs'
 """Desired directory to save log files"""
+SEED_SCENES_DIR = f'{DT_ROOT}/data/seed_scenes'
+"""Directory of seed scenarios"""
 
 # DoppelTest CONFIGS ====================================
 STREAM_LOGGING_LEVEL = logging.INFO
@@ -38,16 +40,10 @@ MAX_ADC_COUNT = 5
 """Number of ADS instances you wish to run simultaneously"""
 MAX_PD_COUNT = 5
 """Number of pedestrians you wish to include in simulations"""
-RUN_FOR_HOUR = 10
+RUN_FOR_HOUR = 12
 """Number of hours you wish to run"""
-HD_MAP_PATH = f'{DT_ROOT}/data/maps/borregas_ave/base_map.bin'
-"""
-The HD map you are currently using
-
-:note: you also need to update ``apollo/modules/common/data/global_flagfile.txt``
-  to match the HD map you are using
-"""
-
+HD_MAP_PATH = f'{DT_ROOT}/data/maps/town02/base_map.bin'
+"""The HD map you are currently using"""
 
 # Constants =================================
 SENSOR_RANGE = 10
