@@ -22,7 +22,6 @@ def is_within_sensor_range(relative_position):
 
 def calculate_angle(relative_position, ego_yaw):
     '''Calculate the angle between ego vehicle's orientation and relative position of the leading vehicle'''
-    # Convert ego yaw angle to radians
     ego_yaw_radians = math.radians(ego_yaw)
 
     # Calculate angle between ego vehicle's orientation and relative position
@@ -30,8 +29,6 @@ def calculate_angle(relative_position, ego_yaw):
 
     # Normalize angle to range [-pi, pi]
     angle = math.atan2(math.sin(angle), math.cos(angle))
-
-    # Convert angle from radians to degrees
     angle_degrees = math.degrees(angle)
 
     return angle_degrees
@@ -44,16 +41,13 @@ def calculate_overlapping_blindspot_angle(ego_yaw, relative_positions):
         angle = calculate_angle(relative_position, ego_yaw)
         blindspot_angles.append(angle)
 
-    # Sort the blind spot angles
     blindspot_angles.sort()
 
     # Find the overlap between the blind spot angles
     if len(blindspot_angles) == 2:
-        # If both vehicles are in front of the ego vehicle
         overlap = min(blindspot_angles[1] - blindspot_angles[0], 360 - (blindspot_angles[1] - blindspot_angles[0]))
         overlap = overlap if overlap < 90 else 0
     else:
-        # If only one vehicle is in front of the ego vehicle
         overlap = 0
     
     return overlap
@@ -62,7 +56,7 @@ def calculate_distance(relative_position):
     '''Calculate distance between ego vehicle and leading vehicle'''
     return abs(relative_position[0]) + abs(relative_position[1])
 
-def get_hidden_vehicle_id(vehicle_positions):
+def get_occluded_vehicle_id(vehicle_positions):
     hidden_vehicle_id = None
     fardest_distance = 0
     
@@ -74,3 +68,7 @@ def get_hidden_vehicle_id(vehicle_positions):
             fardest_distance = distance
     return hidden_vehicle_id
 
+def compute_blindspot_angle(ego_orientation, relative_positions):
+    '''Compute the blind spot angle between ego vehicle's orientation and relative position of leading vehicles'''
+    ego_yaw = get_yaw_from_orientation(ego_orientation)
+    return calculate_overlapping_blindspot_angle(ego_yaw, relative_positions)

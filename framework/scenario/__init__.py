@@ -14,15 +14,18 @@ class ScenarioFitness(base.Fitness):
     """
     # minimize closest distance between pair of ADC
     # maximize blindspot angle
+    # maximize number of scenario change detection
+    # maximize evolutionary coverage
+    # maximize coverage of blindspot
     # maximize number of unique decisions being made
-    # maximize pairs of conflict trajectory
-    # maximize unique violation
-    weights = (-1.0, 1.0, 1.0, 1.0, 1.0)
+    # maximize number of unique violations
+    weights = (-1.0, 1.0, 1.0, 1.0)
     """
-    :note: minimize closest distance, maximize number of decisions,
-      maximize pairs having conflicting trajectory,
-      maximize unique violation. Refer to our paper for more
-      detailed explanation.
+    :note: minimize closest distance, maximize blindspot angle,
+      maximize number of scenario change detection,
+      maximize evolutionary coverage, maximize coverage of blindspot,
+      maximize unique violation. 
+      Refer to our paper for more detailed explanation.
     """
 
 

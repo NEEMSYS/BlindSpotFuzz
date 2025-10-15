@@ -75,6 +75,8 @@ class ADAgent:
         """
         ma = MapParser.get_instance()
         allowed_start = list(ma.get_lanes_not_in_junction())
+        # lanes = [lane for lane in allowed_start if lane.split('_')[0] in ['0', '1', '2', '3']]  #t-juction
+        allowed_start = [lane for lane in allowed_start if lane.split('_')[0] in ['0', '2']]  #merge
         start_r = ''
         routing = None
         while True:

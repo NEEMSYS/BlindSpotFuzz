@@ -14,9 +14,10 @@ ma = MapParser(HD_MAP_PATH)
 x = Scenario(
     ad_section=ADSection(
         [
-            ADAgent(['lane_12', 'lane_15'], 0, 40, 0),
-            ADAgent(['lane_11', 'lane_15'], 3, 40, 0),
-            ADAgent(['lane_10', 'lane_15'], 6, 40, 0),
+            # ADAgent(['lane_12', 'lane_15'], 0, 40, 0),
+            # ADAgent(['lane_11', 'lane_15'], 3, 40, 0),
+            # ADAgent(['lane_10', 'lane_15'], 6, 40, 0),
+            ADAgent(['7_0_1', '1_0_-1'], 10, 50, 0),
         ]
     ),
     pd_section=PDSection.get_one(),

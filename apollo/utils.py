@@ -50,6 +50,33 @@ class PositionEstimate:
         return adc1p.distance(adc2p) < 5
 
 
+def get_adc_front_center(position: Point3D, theta: float) -> Point3D:
+    """
+    Compute the front center coordinate of the ADC.
+
+    :param Point3D position: position of the ADC
+    :param float theta: heading of the ADC (in radians)
+
+    :returns: the front center coordinate of the ADC
+    :rtype: Point3D
+    """
+    front_l = APOLLO_VEHICLE_LENGTH - APOLLO_VEHICLE_back_edge_to_center
+    sin_h = math.sin(theta)
+    cos_h = math.cos(theta)
+
+    # Calculate the front center offset
+    front_center_x = position.x + front_l * cos_h
+    front_center_y = position.y + front_l * sin_h
+
+    # Create the front center Point3D
+    front_center = Point3D()
+    front_center.x = front_center_x
+    front_center.y = front_center_y
+    front_center.z = position.z  # Same z-coordinate as the ADC position
+
+    return front_center
+
+
 def generate_polygon(position: Point3D, theta: float, length: float, width: float) -> List[Point3D]:
     """
     Generate polygon for a perception obstacle

@@ -42,6 +42,6 @@ Remember these steps are done once, you done need to repeat them.
 
 3. You can test the occlusion module via `python test_blindspot.py`
 
-> Make sure to change `town02` in `HD_MAP_PATH` with `borregas_ave` in `config.py` file.
+> Make sure to change `merge` in `HD_MAP_PATH` with `borregas_ave` in `config.py` file.
 
 > You should start seeing 3 Apollo instances being started and the scenario is visualizable via a browser. By switching between them you can see the effect of the occlusion. Each instance's URL is provided for visualization in the terminal.

@@ -42,7 +42,11 @@ class ApolloRunner:
     __min_distance: Optional[float]
     __decisions: Set[Tuple]
     __coords: List[Tuple]
-    __blindspot_angle_beta: Optional[float]
+    __beta: Optional[float]
+    __prev_beta: Optional[float]
+    __scd: Optional[float]
+    __ec: Optional[float]
+    __coverage: Set[Tuple]
 
     def __init__(self,
                  nid: int,
@@ -61,16 +65,24 @@ class ApolloRunner:
         self.start_time = start_time
         self.waypoints = waypoints
 
-    def set_blindspot_angle_beta(self, beta: float):
+    def set_blindspot_angle(self, beta: float):
         """
-        Updates the blindspot angle beta between this instance and another object
+        Updates the blindspot angle beta between this instance and another object if the 
+        argument passed in is greater than the current beta and computes scd & ec
 
-        :param float d: the blindspot angle between this instance and another object.
+        :param float beta: the blindspot angle between this instance and occluded object.
         """
-        if self.__blindspot_angle_beta is None:
-            self.__blindspot_angle_beta = beta
+        if self.__beta is None:
+            self.__beta = beta
+            self.__prev_beta = beta
+            self.__scd = 0
+            self.__ec = beta
         else:
-            self.__blindspot_angle_beta += beta
+            self.__scd = max(abs(beta - self.__prev_beta), self.__scd)
+            self.__prev_beta = beta
+            self.__ec += beta
+            if beta > self.__beta:
+                self.__beta = beta
 
     def set_min_distance(self, d: float):
         """
@@ -84,11 +96,20 @@ class ApolloRunner:
         elif d < self.__min_distance:
             self.__min_distance = d
 
+    def update_coverage(self, coverage: Set[Tuple]):
+        """
+        Updates the coverage of this instance with the new coverage passed in
+
+        :param Set[Tuple]
+        coverage: the new coverage of this instance
+        """
+        self.__coverage.update(coverage)
+
     def register_publishers(self):
         """
         Register publishers for the cyberRT communication
         """
-        for c in [Topics.Localization, Topics.Obstacles, Topics.TrafficLight, Topics.RoutingRequest, Topics.Chassis]:
+        for c in [Topics.Localization, Topics.Obstacles, Topics.TrafficLight, Topics.RoutingRequest]:
             self.container.bridge.add_publisher(c)
 
     def register_subscribers(self):
@@ -102,13 +123,6 @@ class ApolloRunner:
             self.localization = data
             self.__coords.append((data.pose.position.x, data.pose.position.y))
 
-        def ccb(data):
-            """
-            Callback function when localization message is received
-            """
-            #print(f"speed_mps: {data.speed_mps}\nthrottle_percentage: {data.throttle_percentage}\n")
-            #print(data)
-
         def pcb(data):
             """
             Callback function when planning message is received
@@ -119,7 +133,6 @@ class ApolloRunner:
 
         self.container.bridge.add_subscriber(Topics.Localization, lcb)
         self.container.bridge.add_subscriber(Topics.Planning, pcb)
-        self.container.bridge.add_subscriber(Topics.Chassis, ccb)
 
     def initialize(self):
         '''
@@ -138,7 +151,11 @@ class ApolloRunner:
         # initialize class variables
         self.routing_started = False
         self.__min_distance = None
-        self.__blindspot_angle_beta = None
+        self.__beta = None
+        self.__prev_beta = None
+        self.__scd = None
+        self.__ec = None
+        self.__coverage = set()
         self.__decisions = set()
         self.__coords = list()
         self.planning = None
@@ -271,10 +288,41 @@ class ApolloRunner:
         :returns: the blindspot angle beta between this Apollo instance and another object
         :rtype: float
         """
-        if not self.__blindspot_angle_beta:
+        if not self.__beta:
             return 0
-        return self.__blindspot_angle_beta
+        return self.__beta
     
+    def get_scd(self) -> float:
+        """
+        Get the scenario change detection value (scd)
+
+        :returns: the maximum suddden change of occlusion scd of this Apollo instance
+        :rtype: float
+        """
+        if not self.__scd:
+            return 0
+        return self.__scd
+    
+    def get_ec(self) -> float:
+        """
+        Get the evolutionary coverage value (ec)
+
+        :returns: the evolutionary coverage ec of this Apollo instance
+        :rtype: float
+        """
+        if not self.__ec:
+            return 0
+        return self.__ec
+    
+    def get_coverage(self) -> Set[Tuple]:
+        """
+        Get the coverage of this instance
+
+        :returns: the total unique coverage of this instance
+        :rtype: Set[Tuple]
+        """
+        return self.__coverage
+
     def send_change_lane_cmd(self, turn):
         
         # Create a Chassis message to send control commands

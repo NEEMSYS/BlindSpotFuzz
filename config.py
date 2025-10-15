@@ -17,15 +17,15 @@ APOLLO_VEHICLE_back_edge_to_center = 1.043
 APOLLO_ROOT = '/home/musa/dt/apollo'
 """Root directory of Apollo 7.0"""
 DT_ROOT = Path(__file__).parent
-"""Root directory of DoppelTest"""
+"""Root directory of BlindSpotFuzz"""
 RECORDS_DIR = f'{DT_ROOT}/data/records'
 """Desired directory to save record files"""
 LOG_DIR = f'{DT_ROOT}/data/Logs'
 """Desired directory to save log files"""
-SEED_SCENES_DIR = f'{DT_ROOT}/data/seed_scenes'
+SEED_DIR = f'{DT_ROOT}/data/seeds'
 """Directory of seed scenarios"""
 
-# DoppelTest CONFIGS ====================================
+# BlindSpotFuzz CONFIGS ====================================
 STREAM_LOGGING_LEVEL = logging.INFO
 """Global logging level"""
 USE_SIM_CONTROL_STANDALONE = True
@@ -42,9 +42,13 @@ MAX_PD_COUNT = 5
 """Number of pedestrians you wish to include in simulations"""
 RUN_FOR_HOUR = 12
 """Number of hours you wish to run"""
-HD_MAP_PATH = f'{DT_ROOT}/data/maps/town02/base_map.bin'
+HD_MAP_PATH = f'{DT_ROOT}/data/maps/merge/base_map.bin'
 """The HD map you are currently using"""
 
 # Constants =================================
 SENSOR_RANGE = 10
 """AV sensor range within which blindspot angle is calculated"""
+CELL_SIZE = 0.5  
+"""Grid cell size"""
+NUM_SECTORS = 20 
+"""Number of angular divisions"""

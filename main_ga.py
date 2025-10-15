@@ -1,9 +1,11 @@
+from collections import defaultdict
 from copy import deepcopy
 from datetime import datetime
+import json
 import pickle
 from random import random, sample, shuffle, randint
 import shutil
-from config import APOLLO_ROOT, HD_MAP_PATH, SEED_SCENES_DIR, MAX_ADC_COUNT, MAX_PD_COUNT, RECORDS_DIR, RUN_FOR_HOUR
+from config import APOLLO_ROOT, HD_MAP_PATH, SEED_DIR, MAX_ADC_COUNT, MAX_PD_COUNT, RECORDS_DIR, RUN_FOR_HOUR
 from apollo.ApolloContainer import ApolloContainer
 from framework.oracles import RecordAnalyzer
 from framework.oracles.ViolationTracker import ViolationTracker
@@ -18,8 +20,9 @@ from utils import get_logger, remove_record_files
 import os
 import numpy as np
 
+testsuite_coverage = defaultdict(lambda: list())
+ts_coverage = set()
 # EVALUATION (FITNESS)
-
 
 def eval_scenario(ind: Scenario):
     g_name = f'Generation_{ind.gid:05}'
@@ -37,10 +40,16 @@ def eval_scenario(ind: Scenario):
     blindspot_angle = list()
     min_distance = list()
     decisions = set()
+    coverage = set()
+    scd = list()
+    ec = list()
     for a, r in runners:
         min_distance.append(a.get_min_distance())
         blindspot_angle.append(a.get_blindspot_angle())
         decisions.update(a.get_decisions())
+        coverage.update(a.get_coverage())
+        scd.append(a.get_scd())
+        ec.append(a.get_ec())
         c_name = a.container.container_name
         r_name = f"{c_name}.{s_name}.00000"
         record_path = os.path.join(RECORDS_DIR, g_name, s_name, r_name)
@@ -73,14 +82,20 @@ def eval_scenario(ind: Scenario):
             ):
                 unique_violation += 1
 
-    conflict = ind.has_ad_conflict()
-
+    # save the coverage
+    ts = coverage - ts_coverage
+    if len(ts) > 0:
+        testsuite_coverage['coverage'].append(len(ts))
+    ts_coverage.update(coverage)
+    testsuite_coverage['cov'] = list(ts_coverage)
+    
     if unique_violation == 0:
         # no unique violation, remove records
         remove_record_files(g_name, s_name)
         pass
-
-    return min(min_distance), max(blindspot_angle), len(decisions), conflict, unique_violation
+    
+    return min(min_distance), len(coverage), len(decisions), unique_violation
+    # return min(min_distance), max(blindspot_angle), max(scd), max(ec), len(coverage), len(decisions), unique_violation
 
 # MUTATION OPERATOR
 
@@ -89,7 +104,7 @@ def mut_ad_section(ind: ADSection):
     mut_pb = random()
 
     # remove a random 1
-    if mut_pb < 0.1 and len(ind.adcs) > 4:
+    if mut_pb < 0.1 and 4 < len(ind.adcs):
         shuffle(ind.adcs)
         ind.adcs.pop()
         ind.adjust_time()
@@ -161,8 +176,10 @@ def mut_tc_section(ind: TCSection):
 
 def mut_scenario(ind: Scenario):
     mut_pb = random()
-    if mut_pb < 2/3:
+    if mut_pb < 1/3:
         ind.ad_section = mut_ad_section(ind.ad_section)
+    elif mut_pb < 2/3:
+        ind.pd_section = mut_pd_section(ind.pd_section)
     else:
         ind.tc_section = mut_tc_section(ind.tc_section)
     return ind,
@@ -292,8 +309,8 @@ def main():
 
     # start GA
     start_time = datetime.now()
-    # population = [Scenario.get_conflict_one() for _ in range(POP_SIZE)]
-    population = [Scenario.from_json(f'{SEED_SCENES_DIR}/{i}.json') for i in range(POP_SIZE)]
+    population = [Scenario.get_conflict_one() for _ in range(POP_SIZE)]
+    #population = [Scenario.from_json(f'{SEED_SCENES_DIR}/{i}.json') for i in range(POP_SIZE)]
     for index, c in enumerate(population):
         c.gid = 0
         c.cid = index
@@ -353,7 +370,10 @@ def main():
         tdelta = (curr_time - start_time).total_seconds()
         if tdelta / 3600 > RUN_FOR_HOUR:
             break
-
+    # coverage output
+    print(f"Testsuite coverage: {len(testsuite_coverage['cov'])}")
+    with open(os.path.join(RECORDS_DIR, 'coverage.json'), 'w') as fp:
+        json.dump(testsuite_coverage, fp, indent=4)
 
 if __name__ == '__main__':
     main()

@@ -1,0 +1,3856 @@
+header {
+  version: "1"
+  date: "2025-04-15T15:59:41"
+  projection {
+    proj: "+proj=utm +zone=31 +ellps=WGS84 +datum=WGS84 +units=m +no_defs +south"
+  }
+  district: ""
+  rev_major: "6.0"
+  rev_minor: "7.0"
+  left: 165901.24844906555
+  top: 10000024.053544296
+  right: 166141.92472692131
+  bottom: 9999899.98169997
+  vendor: "MathWorks"
+}
+crosswalk {
+  id {
+    id: "17"
+  }
+  polygon {
+    point {
+      x: 165977.86974598095
+      y: 10000003.753707802
+      z: 0
+    }
+    point {
+      x: 165980.3673253273
+      y: 10000006.261025961
+      z: 0
+    }
+    point {
+      x: 165980.39751672134
+      y: 9999990.74584362
+      z: 0
+    }
+    point {
+      x: 165977.8901982173
+      y: 9999993.2434223536
+      z: 0
+    }
+    point {
+      x: 165977.86974598095
+      y: 10000003.753707802
+      z: 0
+    }
+  }
+  overlap_id {
+    id: "19"
+  }
+  overlap_id {
+    id: "21"
+  }
+  overlap_id {
+    id: "23"
+  }
+  overlap_id {
+    id: "41"
+  }
+}
+junction {
+  id {
+    id: "4"
+  }
+  polygon {
+    point {
+      x: 165977.14159595821
+      y: 9999996.7454051729
+      z: 0
+    }
+    point {
+      x: 165977.14837765449
+      y: 9999993.2419701759
+      z: 0
+    }
+    point {
+      x: 165979.14142061531
+      y: 9999993.245880371
+      z: 0
+    }
+    point {
+      x: 165979.13457782409
+      y: 9999996.74931531
+      z: 0
+    }
+    point {
+      x: 165979.12779622938
+      y: 10000000.252689155
+      z: 0
+    }
+    point {
+      x: 165979.12095364102
+      y: 10000003.756124096
+      z: 0
+    }
+    point {
+      x: 165977.12791067967
+      y: 10000003.752275169
+      z: 0
+    }
+    point {
+      x: 165977.13475326821
+      y: 10000000.24884017
+      z: 0
+    }
+  }
+  overlap_id {
+    id: "41"
+  }
+}
+junction {
+  id {
+    id: "10"
+  }
+  polygon {
+    point {
+      x: 166025.57793137751
+      y: 10000000.343109708
+      z: 0
+    }
+    point {
+      x: 166025.57114988944
+      y: 10000003.846543303
+      z: 0
+    }
+    point {
+      x: 166016.5623203073
+      y: 10000003.829009313
+      z: 0
+    }
+    point {
+      x: 166016.56910179625
+      y: 10000000.325575458
+      z: 0
+    }
+    point {
+      x: 166016.57594448188
+      y: 9999996.8221416
+      z: 0
+    }
+    point {
+      x: 166016.5827872688
+      y: 9999993.3187077455
+      z: 0
+    }
+    point {
+      x: 166016.74969891319
+      y: 9999993.3050224651
+      z: 0
+    }
+    point {
+      x: 166016.91208952607
+      y: 9999993.263661135
+      z: 0
+    }
+    point {
+      x: 166017.08407206164
+      y: 9999993.18527621
+      z: 0
+    }
+    point {
+      x: 166017.23827594274
+      y: 9999993.0759161022
+      z: 0
+    }
+    point {
+      x: 166017.28751854581
+      y: 9999993.0305224918
+      z: 0
+    }
+    point {
+      x: 166017.29179519863
+      y: 9999993.02624584
+      z: 0
+    }
+    point {
+      x: 166017.37928329821
+      y: 9999992.9265387431
+      z: 0
+    }
+    point {
+      x: 166017.45278063492
+      y: 9999992.81620111
+      z: 0
+    }
+    point {
+      x: 166017.51100421266
+      y: 9999992.69706579
+      z: 0
+    }
+    point {
+      x: 166017.55303760612
+      y: 9999992.57127111
+      z: 0
+    }
+    point {
+      x: 166017.57747562887
+      y: 9999992.44559862
+      z: 0
+    }
+    point {
+      x: 166017.58572346705
+      y: 9999992.3177878018
+      z: 0
+    }
+    point {
+      x: 166021.08915724338
+      y: 9999992.31797131
+      z: 0
+    }
+    point {
+      x: 166024.59259091807
+      y: 9999992.3181548174
+      z: 0
+    }
+    point {
+      x: 166024.59259091696
+      y: 9999992.3352003321
+      z: 0
+    }
+    point {
+      x: 166024.60652057437
+      y: 9999992.5017453954
+      z: 0
+    }
+    point {
+      x: 166024.64794299728
+      y: 9999992.6636472382
+      z: 0
+    }
+    point {
+      x: 166024.72632791544
+      y: 9999992.8351410013
+      z: 0
+    }
+    point {
+      x: 166024.83544363681
+      y: 9999992.98891721
+      z: 0
+    }
+    point {
+      x: 166024.88095943414
+      y: 9999993.0382209029
+      z: 0
+    }
+    point {
+      x: 166024.88505280105
+      y: 9999993.0423753653
+      z: 0
+    }
+    point {
+      x: 166024.98439332104
+      y: 9999993.1295579839
+      z: 0
+    }
+    point {
+      x: 166025.09442547249
+      y: 9999993.2029331271
+      z: 0
+    }
+    point {
+      x: 166025.21313311963
+      y: 9999993.2611567
+      z: 0
+    }
+    point {
+      x: 166025.33850012609
+      y: 9999993.30319009
+      z: 0
+    }
+    point {
+      x: 166025.4639893237
+      y: 9999993.3278113957
+      z: 0
+    }
+    point {
+      x: 166025.5916168479
+      y: 9999993.3362425175
+      z: 0
+    }
+    point {
+      x: 166025.58477406192
+      y: 9999996.8396761119
+      z: 0
+    }
+  }
+}
+lane {
+  id {
+    id: "0_0_-1"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165921.27145588986
+          y: 10000001.891852457
+          z: 0
+        }
+        point {
+          x: 165977.87315383297
+          y: 10000002.001993552
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165921.27145588986
+        y: 10000001.891852457
+        z: 0
+      }
+      length: 56.546296091318681
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165921.26804724406
+            y: 10000003.643567448
+            z: 0
+          }
+          point {
+            x: 165977.86974519043
+            y: 10000003.753707724
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165921.26804724406
+          y: 10000003.643567448
+          z: 0
+        }
+        length: 56.546296091318673
+      }
+    }
+    length: 56.546296091318673
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165921.27486456081
+            y: 10000000.140137466
+            z: 0
+          }
+          point {
+            x: 165977.87656250084
+            y: 10000000.25027938
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165921.27486456081
+          y: 10000000.140137466
+          z: 0
+        }
+        length: 56.546296091318681
+      }
+    }
+    length: 56.546296091318681
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 56.546296091318681
+  speed_limit: 15.646486078947783
+  successor_id {
+    id: "5_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "0_0_-2"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "0_0_-2"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165921.27827325719
+          y: 9999998.3884224743
+          z: 0
+        }
+        point {
+          x: 165977.87997119414
+          y: 9999998.4985652082
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165921.27827325719
+        y: 9999998.3884224743
+        z: 0
+      }
+      length: 56.546296091318681
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165921.27486456081
+            y: 10000000.140137466
+            z: 0
+          }
+          point {
+            x: 165977.87656250084
+            y: 10000000.25027938
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165921.27486456081
+          y: 10000000.140137466
+          z: 0
+        }
+        length: 56.546296091318681
+      }
+    }
+    length: 56.546296091318681
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165921.28168197902
+            y: 9999996.6367074829
+            z: 0
+          }
+          point {
+            x: 165977.88337991264
+            y: 9999996.7468510363
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165921.28168197902
+          y: 9999996.6367074829
+          z: 0
+        }
+        length: 56.546296091318688
+      }
+    }
+    length: 56.546296091318688
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+    boundary_type {
+      s: 56.546296090903084
+      types: UNKNOWN
+    }
+  }
+  length: 56.546296091318681
+  speed_limit: 15.646486078947783
+  successor_id {
+    id: "5_0_-2"
+  }
+  left_neighbor_forward_lane_id {
+    id: "0_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "0_0_-3"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "0_0_-3"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165921.28509072616
+          y: 9999994.8849924915
+          z: 0
+        }
+        point {
+          x: 165977.88678865659
+          y: 9999994.9951368645
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165921.28509072616
+        y: 9999994.8849924915
+        z: 0
+      }
+      length: 56.546296091318695
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165921.28168197902
+            y: 9999996.6367074829
+            z: 0
+          }
+          point {
+            x: 165977.88337991264
+            y: 9999996.7468510363
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165921.28168197902
+          y: 9999996.6367074829
+          z: 0
+        }
+        length: 56.546296091318688
+      }
+    }
+    length: 56.546296091318688
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+    boundary_type {
+      s: 56.546296090903084
+      types: UNKNOWN
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165921.28849949862
+            y: 9999993.1332775019
+            z: 0
+          }
+          point {
+            x: 165977.89019742596
+            y: 9999993.2434226926
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165921.28849949862
+          y: 9999993.1332775019
+          z: 0
+        }
+        length: 56.546296091318673
+      }
+    }
+    length: 56.546296091318673
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  length: 56.546296091318695
+  speed_limit: 15.646486078947783
+  successor_id {
+    id: "5_0_-3"
+  }
+  left_neighbor_forward_lane_id {
+    id: "0_0_-2"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "1_0_-1"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165980.37560355972
+          y: 10000002.006863061
+          z: 0
+        }
+        point {
+          x: 166015.56664230529
+          y: 10000002.075341182
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165980.37560355972
+        y: 10000002.006863061
+        z: 0
+      }
+      length: 35.156607750382847
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165980.37219491723
+            y: 10000003.758577196
+            z: 0
+          }
+          point {
+            x: 166015.56323366472
+            y: 10000003.82705481
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165980.37219491723
+          y: 10000003.758577196
+          z: 0
+        }
+        length: 35.156607750382847
+      }
+    }
+    length: 35.156607750382847
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165980.37901222723
+            y: 10000000.255148925
+            z: 0
+          }
+          point {
+            x: 166015.57005097088
+            y: 10000000.323627556
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165980.37901222723
+          y: 10000000.255148925
+          z: 0
+        }
+        length: 35.156607750382847
+      }
+    }
+    length: 35.156607750382847
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 35.156607750382847
+  speed_limit: 15.646486078947783
+  predecessor_id {
+    id: "5_0_-1"
+  }
+  successor_id {
+    id: "11_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "1_0_-2"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "1_0_-2"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165980.38242092036
+          y: 9999998.5034347884
+          z: 0
+        }
+        point {
+          x: 166015.57345966215
+          y: 9999998.57191393
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165980.38242092036
+        y: 9999998.5034347884
+        z: 0
+      }
+      length: 35.156607750382847
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165980.37901222723
+            y: 10000000.255148925
+            z: 0
+          }
+          point {
+            x: 166015.57005097088
+            y: 10000000.323627556
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165980.37901222723
+          y: 10000000.255148925
+          z: 0
+        }
+        length: 35.156607750382847
+      }
+    }
+    length: 35.156607750382847
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165980.38582963886
+            y: 9999996.7517206538
+            z: 0
+          }
+          point {
+            x: 166015.57686837867
+            y: 9999996.8202003036
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165980.38582963886
+          y: 9999996.7517206538
+          z: 0
+        }
+        length: 35.156607750382847
+      }
+    }
+    length: 35.156607750382847
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 35.156607750382847
+  speed_limit: 15.646486078947783
+  predecessor_id {
+    id: "5_0_-2"
+  }
+  successor_id {
+    id: "11_0_-2"
+  }
+  left_neighbor_forward_lane_id {
+    id: "1_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "1_0_-3"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "1_0_-3"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165980.38923838263
+          y: 9999995.00000652
+          z: 0
+        }
+        point {
+          x: 166015.5802771204
+          y: 9999995.0684866775
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165980.38923838263
+        y: 9999995.00000652
+        z: 0
+      }
+      length: 35.156607750382847
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165980.38582963886
+            y: 9999996.7517206538
+            z: 0
+          }
+          point {
+            x: 166015.57686837867
+            y: 9999996.8202003036
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165980.38582963886
+          y: 9999996.7517206538
+          z: 0
+        }
+        length: 35.156607750382847
+      }
+    }
+    length: 35.156607750382847
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165980.39264715172
+            y: 9999993.2482923828
+            z: 0
+          }
+          point {
+            x: 166015.58368588757
+            y: 9999993.3167730533
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165980.39264715172
+          y: 9999993.2482923828
+          z: 0
+        }
+        length: 35.156607750382847
+      }
+    }
+    length: 35.156607750382847
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  length: 35.156607750382847
+  speed_limit: 15.646486078947783
+  predecessor_id {
+    id: "5_0_-3"
+  }
+  successor_id {
+    id: "11_0_-3"
+  }
+  left_neighbor_forward_lane_id {
+    id: "1_0_-2"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "2_0_-1"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166027.07696733938
+          y: 10000002.09773908
+          z: 0
+        }
+        point {
+          x: 166121.88807818445
+          y: 10000002.28223158
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166027.07696733938
+        y: 10000002.09773908
+        z: 0
+      }
+      length: 94.718407321462536
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166027.07355869969
+            y: 10000003.84945254
+            z: 0
+          }
+          point {
+            x: 166121.88466955005
+            y: 10000004.033943668
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166027.07355869969
+          y: 10000003.84945254
+          z: 0
+        }
+        length: 94.718407321462536
+      }
+    }
+    length: 94.718407321462536
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166027.08037600451
+            y: 10000000.346025622
+            z: 0
+          }
+          point {
+            x: 166121.89148684416
+            y: 10000000.530519493
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166027.08037600451
+          y: 10000000.346025622
+          z: 0
+        }
+        length: 94.718407321462536
+      }
+    }
+    length: 94.718407321462536
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 94.718407321462536
+  speed_limit: 15.646486078947783
+  predecessor_id {
+    id: "11_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "2_0_-2"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "2_0_-2"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166027.08378469502
+          y: 9999998.5943121612
+          z: 0
+        }
+        point {
+          x: 166121.89489552926
+          y: 9999998.7788074072
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166027.08378469502
+        y: 9999998.5943121612
+        z: 0
+      }
+      length: 94.718407321462536
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166027.08037600451
+            y: 10000000.346025622
+            z: 0
+          }
+          point {
+            x: 166121.89148684416
+            y: 10000000.530519493
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166027.08037600451
+          y: 10000000.346025622
+          z: 0
+        }
+        length: 94.718407321462536
+      }
+    }
+    length: 94.718407321462536
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166027.08719341079
+            y: 9999996.8425987028
+            z: 0
+          }
+          point {
+            x: 166121.89830423973
+            y: 9999997.02709532
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166027.08719341079
+          y: 9999996.8425987028
+          z: 0
+        }
+        length: 94.718407321462536
+      }
+    }
+    length: 94.718407321462536
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 94.718407321462536
+  speed_limit: 15.646486078947783
+  predecessor_id {
+    id: "11_0_-2"
+  }
+  predecessor_id {
+    id: "16_0_-1"
+  }
+  left_neighbor_forward_lane_id {
+    id: "2_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "2_0_-3"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "2_0_-3"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166027.09060215193
+          y: 9999995.0908852424
+          z: 0
+        }
+        point {
+          x: 166121.90171297564
+          y: 9999995.2753832322
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166027.09060215193
+        y: 9999995.0908852424
+        z: 0
+      }
+      length: 94.718407321462536
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166027.08719341079
+            y: 9999996.8425987028
+            z: 0
+          }
+          point {
+            x: 166121.89830423973
+            y: 9999997.02709532
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166027.08719341079
+          y: 9999996.8425987028
+          z: 0
+        }
+        length: 94.718407321462536
+      }
+    }
+    length: 94.718407321462536
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166027.09401091846
+            y: 9999993.339171784
+            z: 0
+          }
+          point {
+            x: 166121.90512173675
+            y: 9999993.5236711465
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166027.09401091846
+          y: 9999993.339171784
+          z: 0
+        }
+        length: 94.718407321462536
+      }
+    }
+    length: 94.718407321462536
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  length: 94.718407321462536
+  speed_limit: 15.646486078947783
+  predecessor_id {
+    id: "13_0_-1"
+  }
+  predecessor_id {
+    id: "11_0_-3"
+  }
+  left_neighbor_forward_lane_id {
+    id: "2_0_-2"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "3_0_-1"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166019.34104674566
+          y: 9999920.0015065838
+          z: 0
+        }
+        point {
+          x: 166019.3374863849
+          y: 9999990.817354057
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166019.34104674566
+        y: 9999920.0015065838
+        z: 0
+      }
+      length: 70.746439722595142
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166017.58932984725
+            y: 9999920.001418
+            z: 0
+          }
+          point {
+            x: 166017.58576948632
+            y: 9999990.8172665
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166017.58932984725
+          y: 9999920.001418
+          z: 0
+        }
+        length: 70.746439722595156
+      }
+    }
+    length: 70.746439722595156
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166021.09276361886
+            y: 9999920.0015951656
+            z: 0
+          }
+          point {
+            x: 166021.0892032581
+            y: 9999990.8174416143
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166021.09276361886
+          y: 9999920.0015951656
+          z: 0
+        }
+        length: 70.746439722595156
+      }
+    }
+    length: 70.746439722595156
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 70.746439722595142
+  speed_limit: 15.646486078947783
+  successor_id {
+    id: "16_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "3_0_-2"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "3_0_-2"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166022.84448046674
+          y: 9999920.0016837474
+          z: 0
+        }
+        point {
+          x: 166022.84092010604
+          y: 9999990.8175291717
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166022.84448046674
+        y: 9999920.0016837474
+        z: 0
+      }
+      length: 70.74643972259517
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166021.09276361886
+            y: 9999920.0015951656
+            z: 0
+          }
+          point {
+            x: 166021.0892032581
+            y: 9999990.8174416143
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166021.09276361886
+          y: 9999920.0015951656
+          z: 0
+        }
+        length: 70.746439722595156
+      }
+    }
+    length: 70.746439722595156
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166024.59619728907
+            y: 9999920.0017723311
+            z: 0
+          }
+          point {
+            x: 166024.59263692866
+            y: 9999990.8176167272
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166024.59619728907
+          y: 9999920.0017723311
+          z: 0
+        }
+        length: 70.746439722595156
+      }
+    }
+    length: 70.746439722595156
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  length: 70.74643972259517
+  speed_limit: 15.646486078947783
+  successor_id {
+    id: "13_0_-1"
+  }
+  left_neighbor_forward_lane_id {
+    id: "3_0_-1"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "5_0_-1"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165977.87315383297
+          y: 10000002.001993552
+          z: 0
+        }
+        point {
+          x: 165980.37560355972
+          y: 10000002.006863061
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165977.87315383297
+        y: 10000002.001993552
+        z: 0
+      }
+      length: 2.5000009344730021
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165977.86974519043
+            y: 10000003.753707724
+            z: 0
+          }
+          point {
+            x: 165980.37219491723
+            y: 10000003.758577196
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165977.86974519043
+          y: 10000003.753707724
+          z: 0
+        }
+        length: 2.5000009344730092
+      }
+    }
+    length: 2.5000009344730092
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165977.87656250084
+            y: 10000000.25027938
+            z: 0
+          }
+          point {
+            x: 165980.37901222723
+            y: 10000000.255148925
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165977.87656250084
+          y: 10000000.25027938
+          z: 0
+        }
+        length: 2.5000009344730092
+      }
+    }
+    length: 2.5000009344730092
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+    boundary_type {
+      s: 2.4999982754997561
+      types: DOTTED_WHITE
+    }
+  }
+  length: 2.5000009344730021
+  speed_limit: 15.646486078947783
+  overlap_id {
+    id: "19"
+  }
+  overlap_id {
+    id: "20"
+  }
+  predecessor_id {
+    id: "0_0_-1"
+  }
+  successor_id {
+    id: "1_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "5_0_-2"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "5_0_-2"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165977.87997119414
+          y: 9999998.4985652082
+          z: 0
+        }
+        point {
+          x: 165980.38242092036
+          y: 9999998.5034347884
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165977.87997119414
+        y: 9999998.4985652082
+        z: 0
+      }
+      length: 2.5000009344730163
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165977.87656250084
+            y: 10000000.25027938
+            z: 0
+          }
+          point {
+            x: 165980.37901222723
+            y: 10000000.255148925
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165977.87656250084
+          y: 10000000.25027938
+          z: 0
+        }
+        length: 2.5000009344730092
+      }
+    }
+    length: 2.5000009344730092
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+    boundary_type {
+      s: 2.4999982754997561
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165977.88337991264
+            y: 9999996.7468510363
+            z: 0
+          }
+          point {
+            x: 165980.38582963886
+            y: 9999996.7517206538
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165977.88337991264
+          y: 9999996.7468510363
+          z: 0
+        }
+        length: 2.5000009344730092
+      }
+    }
+    length: 2.5000009344730092
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+    boundary_type {
+      s: 2.4999998887419537
+      types: DOTTED_WHITE
+    }
+  }
+  length: 2.5000009344730163
+  speed_limit: 15.646486078947783
+  overlap_id {
+    id: "21"
+  }
+  overlap_id {
+    id: "22"
+  }
+  predecessor_id {
+    id: "0_0_-2"
+  }
+  successor_id {
+    id: "1_0_-2"
+  }
+  left_neighbor_forward_lane_id {
+    id: "5_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "5_0_-3"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "5_0_-3"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165977.88678865659
+          y: 9999994.9951368645
+          z: 0
+        }
+        point {
+          x: 165980.38923838263
+          y: 9999995.00000652
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165977.88678865659
+        y: 9999994.9951368645
+        z: 0
+      }
+      length: 2.5000009344730092
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165977.88337991264
+            y: 9999996.7468510363
+            z: 0
+          }
+          point {
+            x: 165980.38582963886
+            y: 9999996.7517206538
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165977.88337991264
+          y: 9999996.7468510363
+          z: 0
+        }
+        length: 2.5000009344730092
+      }
+    }
+    length: 2.5000009344730092
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+    boundary_type {
+      s: 2.4999998887419537
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 165977.89019742596
+            y: 9999993.2434226926
+            z: 0
+          }
+          point {
+            x: 165980.39264715172
+            y: 9999993.2482923828
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 165977.89019742596
+          y: 9999993.2434226926
+          z: 0
+        }
+        length: 2.5000009344730092
+      }
+    }
+    length: 2.5000009344730092
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  length: 2.5000009344730092
+  speed_limit: 15.646486078947783
+  overlap_id {
+    id: "23"
+  }
+  overlap_id {
+    id: "24"
+  }
+  predecessor_id {
+    id: "0_0_-3"
+  }
+  successor_id {
+    id: "1_0_-3"
+  }
+  left_neighbor_forward_lane_id {
+    id: "5_0_-2"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "11_0_-1"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166015.56664230529
+          y: 10000002.075341182
+          z: 0
+        }
+        point {
+          x: 166027.07696733938
+          y: 10000002.09773908
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166015.56664230529
+        y: 10000002.075341182
+        z: 0
+      }
+      length: 11.499065524044042
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166015.56323366472
+            y: 10000003.82705481
+            z: 0
+          }
+          point {
+            x: 166027.07355869969
+            y: 10000003.84945254
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166015.56323366472
+          y: 10000003.82705481
+          z: 0
+        }
+        length: 11.499065524044042
+      }
+    }
+    length: 11.499065524044042
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166015.57005097088
+            y: 10000000.323627556
+            z: 0
+          }
+          point {
+            x: 166027.08037600451
+            y: 10000000.346025622
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166015.57005097088
+          y: 10000000.323627556
+          z: 0
+        }
+        length: 11.499065524044042
+      }
+    }
+    length: 11.499065524044042
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 11.499065524044042
+  speed_limit: 15.646486078947783
+  overlap_id {
+    id: "26"
+  }
+  predecessor_id {
+    id: "1_0_-1"
+  }
+  successor_id {
+    id: "2_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "11_0_-2"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "11_0_-2"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166015.57345966215
+          y: 9999998.57191393
+          z: 0
+        }
+        point {
+          x: 166027.08378469502
+          y: 9999998.5943121612
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166015.57345966215
+        y: 9999998.57191393
+        z: 0
+      }
+      length: 11.499065524044042
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166015.57005097088
+            y: 10000000.323627556
+            z: 0
+          }
+          point {
+            x: 166027.08037600451
+            y: 10000000.346025622
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166015.57005097088
+          y: 10000000.323627556
+          z: 0
+        }
+        length: 11.499065524044042
+      }
+    }
+    length: 11.499065524044042
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166015.57686837867
+            y: 9999996.8202003036
+            z: 0
+          }
+          point {
+            x: 166027.08719341079
+            y: 9999996.8425987028
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166015.57686837867
+          y: 9999996.8202003036
+          z: 0
+        }
+        length: 11.499065524044042
+      }
+    }
+    length: 11.499065524044042
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 11.499065524044042
+  speed_limit: 15.646486078947783
+  overlap_id {
+    id: "27"
+  }
+  overlap_id {
+    id: "28"
+  }
+  predecessor_id {
+    id: "1_0_-2"
+  }
+  successor_id {
+    id: "2_0_-2"
+  }
+  left_neighbor_forward_lane_id {
+    id: "11_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "11_0_-3"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "11_0_-3"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166015.5802771204
+          y: 9999995.0684866775
+          z: 0
+        }
+        point {
+          x: 166027.09060215193
+          y: 9999995.0908852424
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166015.5802771204
+        y: 9999995.0684866775
+        z: 0
+      }
+      length: 11.499065524044042
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166015.57686837867
+            y: 9999996.8202003036
+            z: 0
+          }
+          point {
+            x: 166027.08719341079
+            y: 9999996.8425987028
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166015.57686837867
+          y: 9999996.8202003036
+          z: 0
+        }
+        length: 11.499065524044042
+      }
+    }
+    length: 11.499065524044042
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166015.58368588757
+            y: 9999993.3167730533
+            z: 0
+          }
+          point {
+            x: 166027.09401091846
+            y: 9999993.339171784
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166015.58368588757
+          y: 9999993.3167730533
+          z: 0
+        }
+        length: 11.499065524044042
+      }
+    }
+    length: 11.499065524044042
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+    boundary_type {
+      s: 2.0000002014771638
+      types: UNKNOWN
+    }
+    boundary_type {
+      s: 9.0000125023463227
+      types: UNKNOWN
+    }
+  }
+  length: 11.499065524044042
+  speed_limit: 15.646486078947783
+  overlap_id {
+    id: "29"
+  }
+  overlap_id {
+    id: "30"
+  }
+  overlap_id {
+    id: "31"
+  }
+  overlap_id {
+    id: "32"
+  }
+  predecessor_id {
+    id: "1_0_-3"
+  }
+  successor_id {
+    id: "2_0_-3"
+  }
+  left_neighbor_forward_lane_id {
+    id: "11_0_-2"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "13_0_-1"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166022.84092010604
+          y: 9999990.8175291717
+          z: 0
+        }
+        point {
+          x: 166022.91109505168
+          y: 9999992.1310392581
+          z: 0
+        }
+        point {
+          x: 166023.27250440727
+          y: 9999993.1455237214
+          z: 0
+        }
+        point {
+          x: 166023.91185298859
+          y: 9999994.012142919
+          z: 0
+        }
+        point {
+          x: 166024.77202912414
+          y: 9999994.6539363712
+          z: 0
+        }
+        point {
+          x: 166025.78162558249
+          y: 9999995.01796493
+          z: 0
+        }
+        point {
+          x: 166027.09060215193
+          y: 9999995.0908852424
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166022.84092010604
+        y: 9999990.8175291717
+        z: 0
+      }
+      length: 6.9385754607074617
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166021.0892032581
+            y: 9999990.8174416143
+            z: 0
+          }
+          point {
+            x: 166021.11511891946
+            y: 9999991.9457263425
+            z: 0
+          }
+          point {
+            x: 166021.32135651627
+            y: 9999992.98696129
+            z: 0
+          }
+          point {
+            x: 166021.72602022684
+            y: 9999993.9682621825
+            z: 0
+          }
+          point {
+            x: 166022.31367886259
+            y: 9999994.8522087187
+            z: 0
+          }
+          point {
+            x: 166023.06178370531
+            y: 9999995.60477786
+            z: 0
+          }
+          point {
+            x: 166023.94216650538
+            y: 9999996.196609322
+            z: 0
+          }
+          point {
+            x: 166024.92121055
+            y: 9999996.605034465
+            z: 0
+          }
+          point {
+            x: 166025.9611822791
+            y: 9999996.8143120855
+            z: 0
+          }
+          point {
+            x: 166027.08719341079
+            y: 9999996.8425987028
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166021.0892032581
+          y: 9999990.8174416143
+          z: 0
+        }
+        length: 9.6830511858644428
+      }
+    }
+    length: 9.6830511858644428
+    virtual: false
+    boundary_type {
+      s: 0
+      types: DOTTED_WHITE
+    }
+    boundary_type {
+      s: 0.27777485497821885
+      types: UNKNOWN
+    }
+    boundary_type {
+      s: 9.187188275459599
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166024.59263692866
+            y: 9999990.8176167272
+            z: 0
+          }
+          point {
+            x: 166024.73853005387
+            y: 9999992.1518922225
+            z: 0
+          }
+          point {
+            x: 166025.44198269636
+            y: 9999993.0148225669
+            z: 0
+          }
+          point {
+            x: 166026.49835782161
+            y: 9999993.3380126618
+            z: 0
+          }
+          point {
+            x: 166027.09401091846
+            y: 9999993.339171784
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166024.59263692866
+          y: 9999990.8176167272
+          z: 0
+        }
+        length: 4.190492425896462
+      }
+    }
+    length: 4.190492425896462
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  length: 6.9385754607074617
+  speed_limit: 15.646486078947783
+  overlap_id {
+    id: "34"
+  }
+  overlap_id {
+    id: "30"
+  }
+  overlap_id {
+    id: "31"
+  }
+  predecessor_id {
+    id: "3_0_-2"
+  }
+  successor_id {
+    id: "2_0_-3"
+  }
+  type: CITY_DRIVING
+  turn: RIGHT_TURN
+  direction: FORWARD
+}
+lane {
+  id {
+    id: "16_0_-1"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166019.3374863849
+          y: 9999990.817354057
+          z: 0
+        }
+        point {
+          x: 166019.48384661117
+          y: 9999992.4150494933
+          z: 0
+        }
+        point {
+          x: 166019.91751225322
+          y: 9999993.8509978112
+          z: 0
+        }
+        point {
+          x: 166020.62194513681
+          y: 9999995.1753043272
+          z: 0
+        }
+        point {
+          x: 166021.57028968271
+          y: 9999996.3374816068
+          z: 0
+        }
+        point {
+          x: 166022.72782197356
+          y: 9999997.293337997
+          z: 0
+        }
+        point {
+          x: 166024.04981233331
+          y: 9999998.0045931432
+          z: 0
+        }
+        point {
+          x: 166025.48529675853
+          y: 9999998.4438274875
+          z: 0
+        }
+        point {
+          x: 166026.97893594444
+          y: 9999998.5941081326
+          z: 0
+        }
+        point {
+          x: 166027.08355243935
+          y: 9999998.5943117086
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166019.3374863849
+        y: 9999990.817354057
+        z: 0
+      }
+      length: 12.2166625001769
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166017.58576948632
+            y: 9999990.8172665
+            z: 0
+          }
+          point {
+            x: 166017.63078360457
+            y: 9999991.8431338221
+            z: 0
+          }
+          point {
+            x: 166017.86613240914
+            y: 9999993.2054423224
+            z: 0
+          }
+          point {
+            x: 166018.29805278714
+            y: 9999994.5187276248
+            z: 0
+          }
+          point {
+            x: 166018.917269458
+            y: 9999995.7547875755
+            z: 0
+          }
+          point {
+            x: 166019.71048504551
+            y: 9999996.8870783914
+            z: 0
+          }
+          point {
+            x: 166020.66127310507
+            y: 9999997.8917791769
+            z: 0
+          }
+          point {
+            x: 166021.75043025787
+            y: 9999998.7470289338
+            z: 0
+          }
+          point {
+            x: 166022.95345024543
+            y: 9999999.43292858
+            z: 0
+          }
+          point {
+            x: 166024.24420884828
+            y: 9999999.934583446
+            z: 0
+          }
+          point {
+            x: 166025.59467655822
+            y: 10000000.241099838
+            z: 0
+          }
+          point {
+            x: 166026.97552725393
+            y: 10000000.345821595
+            z: 0
+          }
+          point {
+            x: 166027.08014374884
+            y: 10000000.346025169
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166017.58576948632
+          y: 9999990.8172665
+          z: 0
+        }
+        length: 14.965571881902809
+      }
+    }
+    length: 14.965571881902809
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: 166021.0892032581
+            y: 9999990.8174416143
+            z: 0
+          }
+          point {
+            x: 166021.20218955068
+            y: 9999992.0747414753
+            z: 0
+          }
+          point {
+            x: 166021.53697170148
+            y: 9999993.1832680143
+            z: 0
+          }
+          point {
+            x: 166022.08078134077
+            y: 9999994.2056090739
+            z: 0
+          }
+          point {
+            x: 166022.81288644142
+            y: 9999995.102789253
+            z: 0
+          }
+          point {
+            x: 166023.70521369873
+            y: 9999995.8396470826
+            z: 0
+          }
+          point {
+            x: 166024.72431964229
+            y: 9999996.3879448548
+            z: 0
+          }
+          point {
+            x: 166025.83091675676
+            y: 9999996.7265451718
+            z: 0
+          }
+          point {
+            x: 166026.98234466027
+            y: 9999996.8423946723
+            z: 0
+          }
+          point {
+            x: 166027.08696115518
+            y: 9999996.84259825
+            z: 0
+          }
+        }
+        s: 0
+        start_position {
+          x: 166021.0892032581
+          y: 9999990.8174416143
+          z: 0
+        }
+        length: 9.4721867773088189
+      }
+    }
+    length: 9.4721867773088189
+    virtual: false
+    boundary_type {
+      s: 0
+      types: UNKNOWN
+    }
+  }
+  length: 12.2166625001769
+  speed_limit: 15.646486078947783
+  overlap_id {
+    id: "38"
+  }
+  overlap_id {
+    id: "28"
+  }
+  overlap_id {
+    id: "32"
+  }
+  predecessor_id {
+    id: "3_0_-1"
+  }
+  successor_id {
+    id: "2_0_-2"
+  }
+  type: CITY_DRIVING
+  turn: RIGHT_TURN
+  direction: FORWARD
+}
+overlap {
+  id {
+    id: "28"
+  }
+  object {
+    id {
+      id: "11_0_-2"
+    }
+    lane_overlap_info {
+      start_s: 11.41875343453591
+      end_s: 11.41875343453591
+    }
+  }
+  object {
+    id {
+      id: "16_0_-1"
+    }
+    lane_overlap_info {
+      start_s: 9.396436752695621
+      end_s: 9.396436752695621
+    }
+  }
+}
+overlap {
+  id {
+    id: "30"
+  }
+  object {
+    id {
+      id: "11_0_-3"
+    }
+    lane_overlap_info {
+      start_s: 10.903987102224145
+      end_s: 10.903987102224145
+    }
+  }
+  object {
+    id {
+      id: "13_0_-1"
+    }
+    lane_overlap_info {
+      start_s: 9.1872360463767571
+      end_s: 9.1872360463767571
+    }
+  }
+}
+overlap {
+  id {
+    id: "31"
+  }
+  object {
+    id {
+      id: "11_0_-3"
+    }
+    lane_overlap_info {
+      start_s: 11.000012393364505
+      end_s: 11.000012393364505
+    }
+  }
+  object {
+    id {
+      id: "13_0_-1"
+    }
+    lane_overlap_info {
+      start_s: 9.1872360463767571
+      end_s: 9.1872360463767571
+    }
+  }
+}
+overlap {
+  id {
+    id: "32"
+  }
+  object {
+    id {
+      id: "11_0_-3"
+    }
+    lane_overlap_info {
+      start_s: 4.9788728269151585
+      end_s: 4.9788728269151585
+    }
+  }
+  object {
+    id {
+      id: "16_0_-1"
+    }
+    lane_overlap_info {
+      start_s: 3.490962054935868
+      end_s: 3.490962054935868
+    }
+  }
+}
+overlap {
+  id {
+    id: "19"
+  }
+  object {
+    id {
+      id: "5_0_-1"
+    }
+    lane_overlap_info {
+      start_s: 3.9563376732290543e-07
+      end_s: 0.76666666903156977
+      is_merge: false
+    }
+  }
+  object {
+    id {
+      id: "17"
+    }
+    crosswalk_overlap_info {
+    }
+  }
+}
+overlap {
+  id {
+    id: "20"
+  }
+  object {
+    id {
+      id: "5_0_-1"
+    }
+    lane_overlap_info {
+      start_s: 0
+      end_s: 2.5000009344730074
+      is_merge: false
+    }
+  }
+  object {
+    id {
+      id: "4"
+    }
+    junction_overlap_info {
+    }
+  }
+}
+overlap {
+  id {
+    id: "21"
+  }
+  object {
+    id {
+      id: "5_0_-2"
+    }
+    lane_overlap_info {
+      start_s: 0.30000000307637464
+      end_s: 0.5000243248942019
+      is_merge: false
+    }
+  }
+  object {
+    id {
+      id: "17"
+    }
+    crosswalk_overlap_info {
+    }
+  }
+}
+overlap {
+  id {
+    id: "22"
+  }
+  object {
+    id {
+      id: "5_0_-2"
+    }
+    lane_overlap_info {
+      start_s: 0
+      end_s: 2.5000009344730074
+      is_merge: false
+    }
+  }
+  object {
+    id {
+      id: "4"
+    }
+    junction_overlap_info {
+    }
+  }
+}
+overlap {
+  id {
+    id: "23"
+  }
+  object {
+    id {
+      id: "5_0_-3"
+    }
+    lane_overlap_info {
+      start_s: 2.4715832336458088e-07
+      end_s: 0.34516129647994087
+      is_merge: false
+    }
+  }
+  object {
+    id {
+      id: "17"
+    }
+    crosswalk_overlap_info {
+    }
+  }
+}
+overlap {
+  id {
+    id: "24"
+  }
+  object {
+    id {
+      id: "5_0_-3"
+    }
+    lane_overlap_info {
+      start_s: 0
+      end_s: 2.5000009344730074
+      is_merge: false
+    }
+  }
+  object {
+    id {
+      id: "4"
+    }
+    junction_overlap_info {
+    }
+  }
+}
+overlap {
+  id {
+    id: "26"
+  }
+  object {
+    id {
+      id: "11_0_-1"
+    }
+    lane_overlap_info {
+      start_s: 0
+      end_s: 11.499065524044042
+      is_merge: false
+    }
+  }
+  object {
+    id {
+      id: "10"
+    }
+    junction_overlap_info {
+    }
+  }
+}
+overlap {
+  id {
+    id: "27"
+  }
+  object {
+    id {
+      id: "11_0_-2"
+    }
+    lane_overlap_info {
+      start_s: 0
+      end_s: 11.499065524044042
+      is_merge: false
+    }
+  }
+  object {
+    id {
+      id: "10"
+    }
+    junction_overlap_info {
+    }
+  }
+}
+overlap {
+  id {
+    id: "29"
+  }
+  object {
+    id {
+      id: "11_0_-3"
+    }
+    lane_overlap_info {
+      start_s: 0
+      end_s: 11.499065524044042
+      is_merge: false
+    }
+  }
+  object {
+    id {
+      id: "10"
+    }
+    junction_overlap_info {
+    }
+  }
+}
+overlap {
+  id {
+    id: "34"
+  }
+  object {
+    id {
+      id: "13_0_-1"
+    }
+    lane_overlap_info {
+      start_s: 0
+      end_s: 9.6862411904944228
+      is_merge: false
+    }
+  }
+  object {
+    id {
+      id: "10"
+    }
+    junction_overlap_info {
+    }
+  }
+}
+overlap {
+  id {
+    id: "38"
+  }
+  object {
+    id {
+      id: "16_0_-1"
+    }
+    lane_overlap_info {
+      start_s: 0
+      end_s: 9.4758988131623152
+      is_merge: false
+    }
+  }
+  object {
+    id {
+      id: "10"
+    }
+    junction_overlap_info {
+    }
+  }
+}
+overlap {
+  id {
+    id: "41"
+  }
+  object {
+    id {
+      id: "4"
+    }
+    junction_overlap_info {
+    }
+  }
+  object {
+    id {
+      id: "17"
+    }
+    crosswalk_overlap_info {
+    }
+  }
+}
+road {
+  id {
+    id: "0"
+  }
+  section {
+    id {
+      id: "0"
+    }
+    lane_id {
+      id: "0_0_-1"
+    }
+    lane_id {
+      id: "0_0_-2"
+    }
+    lane_id {
+      id: "0_0_-3"
+    }
+    boundary {
+      outer_polygon {
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 165921.26804724406
+                  y: 10000003.643567448
+                  z: 0
+                }
+                point {
+                  x: 165977.86974519043
+                  y: 10000003.753707724
+                  z: 0
+                }
+              }
+            }
+          }
+          type: LEFT_BOUNDARY
+        }
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 165921.28849949862
+                  y: 9999993.1332775019
+                  z: 0
+                }
+                point {
+                  x: 165977.89019742596
+                  y: 9999993.2434226926
+                  z: 0
+                }
+              }
+            }
+          }
+          type: RIGHT_BOUNDARY
+        }
+      }
+    }
+  }
+  type: CITY_ROAD
+}
+road {
+  id {
+    id: "1"
+  }
+  section {
+    id {
+      id: "0"
+    }
+    lane_id {
+      id: "1_0_-1"
+    }
+    lane_id {
+      id: "1_0_-2"
+    }
+    lane_id {
+      id: "1_0_-3"
+    }
+    boundary {
+      outer_polygon {
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 165980.37219491723
+                  y: 10000003.758577196
+                  z: 0
+                }
+                point {
+                  x: 166015.56323366472
+                  y: 10000003.82705481
+                  z: 0
+                }
+              }
+            }
+          }
+          type: LEFT_BOUNDARY
+        }
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 165980.39264715172
+                  y: 9999993.2482923828
+                  z: 0
+                }
+                point {
+                  x: 166015.58368588757
+                  y: 9999993.3167730533
+                  z: 0
+                }
+              }
+            }
+          }
+          type: RIGHT_BOUNDARY
+        }
+      }
+    }
+  }
+  type: CITY_ROAD
+}
+road {
+  id {
+    id: "2"
+  }
+  section {
+    id {
+      id: "0"
+    }
+    lane_id {
+      id: "2_0_-1"
+    }
+    lane_id {
+      id: "2_0_-2"
+    }
+    lane_id {
+      id: "2_0_-3"
+    }
+    boundary {
+      outer_polygon {
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 166027.07355869969
+                  y: 10000003.84945254
+                  z: 0
+                }
+                point {
+                  x: 166121.88466955005
+                  y: 10000004.033943668
+                  z: 0
+                }
+              }
+            }
+          }
+          type: LEFT_BOUNDARY
+        }
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 166027.09401091846
+                  y: 9999993.339171784
+                  z: 0
+                }
+                point {
+                  x: 166121.90512173675
+                  y: 9999993.5236711465
+                  z: 0
+                }
+              }
+            }
+          }
+          type: RIGHT_BOUNDARY
+        }
+      }
+    }
+  }
+  type: CITY_ROAD
+}
+road {
+  id {
+    id: "3"
+  }
+  section {
+    id {
+      id: "0"
+    }
+    lane_id {
+      id: "3_0_-1"
+    }
+    lane_id {
+      id: "3_0_-2"
+    }
+    boundary {
+      outer_polygon {
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 166017.58932984725
+                  y: 9999920.001418
+                  z: 0
+                }
+                point {
+                  x: 166017.58576948632
+                  y: 9999990.8172665
+                  z: 0
+                }
+              }
+            }
+          }
+          type: LEFT_BOUNDARY
+        }
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 166024.59619728907
+                  y: 9999920.0017723311
+                  z: 0
+                }
+                point {
+                  x: 166024.59263692866
+                  y: 9999990.8176167272
+                  z: 0
+                }
+              }
+            }
+          }
+          type: RIGHT_BOUNDARY
+        }
+      }
+    }
+  }
+  type: CITY_ROAD
+}
+road {
+  id {
+    id: "5"
+  }
+  section {
+    id {
+      id: "0"
+    }
+    lane_id {
+      id: "5_0_-1"
+    }
+    lane_id {
+      id: "5_0_-2"
+    }
+    lane_id {
+      id: "5_0_-3"
+    }
+    boundary {
+      outer_polygon {
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 165977.86974519043
+                  y: 10000003.753707724
+                  z: 0
+                }
+                point {
+                  x: 165979.15648349532
+                  y: 10000003.756211564
+                  z: 0
+                }
+                point {
+                  x: 165980.37219293287
+                  y: 10000003.758577192
+                  z: 0
+                }
+                point {
+                  x: 165980.37219491723
+                  y: 10000003.758577196
+                  z: 0
+                }
+              }
+            }
+          }
+          type: LEFT_BOUNDARY
+        }
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 165977.89019742596
+                  y: 9999993.2434226926
+                  z: 0
+                }
+                point {
+                  x: 165979.17693573015
+                  y: 9999993.2459266465
+                  z: 0
+                }
+                point {
+                  x: 165980.39264516754
+                  y: 9999993.24829238
+                  z: 0
+                }
+                point {
+                  x: 165980.39264715172
+                  y: 9999993.2482923828
+                  z: 0
+                }
+              }
+            }
+          }
+          type: RIGHT_BOUNDARY
+        }
+      }
+    }
+  }
+  junction_id {
+    id: "4"
+  }
+  type: CITY_ROAD
+}
+road {
+  id {
+    id: "11"
+  }
+  section {
+    id {
+      id: "0"
+    }
+    lane_id {
+      id: "11_0_-1"
+    }
+    lane_id {
+      id: "11_0_-2"
+    }
+    lane_id {
+      id: "11_0_-3"
+    }
+    boundary {
+      outer_polygon {
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 166015.56323366472
+                  y: 10000003.82705481
+                  z: 0
+                }
+                point {
+                  x: 166026.57401715097
+                  y: 10000003.848480491
+                  z: 0
+                }
+                point {
+                  x: 166027.07355869969
+                  y: 10000003.84945254
+                  z: 0
+                }
+              }
+            }
+          }
+          type: LEFT_BOUNDARY
+        }
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 166015.58368588757
+                  y: 9999993.3167730533
+                  z: 0
+                }
+                point {
+                  x: 166017.58564450208
+                  y: 9999993.3206688017
+                  z: 0
+                }
+                point {
+                  x: 166024.59251099935
+                  y: 9999993.3343039434
+                  z: 0
+                }
+                point {
+                  x: 166026.59446936991
+                  y: 9999993.3381996918
+                  z: 0
+                }
+                point {
+                  x: 166027.09401091846
+                  y: 9999993.339171784
+                  z: 0
+                }
+              }
+            }
+          }
+          type: RIGHT_BOUNDARY
+        }
+      }
+    }
+  }
+  junction_id {
+    id: "10"
+  }
+  type: CITY_ROAD
+}
+road {
+  id {
+    id: "13"
+  }
+  section {
+    id {
+      id: "0"
+    }
+    lane_id {
+      id: "13_0_-1"
+    }
+    boundary {
+      outer_polygon {
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 166021.0892032581
+                  y: 9999990.8174416143
+                  z: 0
+                }
+                point {
+                  x: 166021.08918936062
+                  y: 9999991.0954889823
+                  z: 0
+                }
+                point {
+                  x: 166021.08917819534
+                  y: 9999991.3188817
+                  z: 0
+                }
+                point {
+                  x: 166021.08917339175
+                  y: 9999991.4149934333
+                  z: 0
+                }
+                point {
+                  x: 166021.11511891946
+                  y: 9999991.9457263425
+                  z: 0
+                }
+                point {
+                  x: 166021.19276061346
+                  y: 9999992.47139007
+                  z: 0
+                }
+                point {
+                  x: 166021.32135651627
+                  y: 9999992.98696129
+                  z: 0
+                }
+                point {
+                  x: 166021.49967774347
+                  y: 9999993.4875131138
+                  z: 0
+                }
+                point {
+                  x: 166021.72602022684
+                  y: 9999993.9682621825
+                  z: 0
+                }
+                point {
+                  x: 166021.99822099897
+                  y: 9999994.4246143773
+                  z: 0
+                }
+                point {
+                  x: 166022.31367886259
+                  y: 9999994.8522087187
+                  z: 0
+                }
+                point {
+                  x: 166022.66937924817
+                  y: 9999995.2469590437
+                  z: 0
+                }
+                point {
+                  x: 166023.06178370531
+                  y: 9999995.60477786
+                  z: 0
+                }
+                point {
+                  x: 166023.48741646745
+                  y: 9999995.92235039
+                  z: 0
+                }
+                point {
+                  x: 166023.94216650538
+                  y: 9999996.196609322
+                  z: 0
+                }
+                point {
+                  x: 166024.4216415569
+                  y: 9999996.42490569
+                  z: 0
+                }
+                point {
+                  x: 166024.92121055
+                  y: 9999996.605034465
+                  z: 0
+                }
+                point {
+                  x: 166025.43604833313
+                  y: 9999996.7352558486
+                  z: 0
+                }
+                point {
+                  x: 166025.9611822791
+                  y: 9999996.8143120855
+                  z: 0
+                }
+                point {
+                  x: 166026.49154031393
+                  y: 9999996.8414395973
+                  z: 0
+                }
+                point {
+                  x: 166026.58765186236
+                  y: 9999996.8416266236
+                  z: 0
+                }
+                point {
+                  x: 166027.08719341079
+                  y: 9999996.8425987028
+                  z: 0
+                }
+              }
+            }
+          }
+          type: LEFT_BOUNDARY
+        }
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 166024.59263692866
+                  y: 9999990.8176167272
+                  z: 0
+                }
+                point {
+                  x: 166024.59261186572
+                  y: 9999991.3190568
+                  z: 0
+                }
+                point {
+                  x: 166024.59260706225
+                  y: 9999991.4151685312
+                  z: 0
+                }
+                point {
+                  x: 166024.62942946656
+                  y: 9999991.7906884532
+                  z: 0
+                }
+                point {
+                  x: 166024.73853005387
+                  y: 9999992.1518922225
+                  z: 0
+                }
+                point {
+                  x: 166024.91574845213
+                  y: 9999992.4850059245
+                  z: 0
+                }
+                point {
+                  x: 166025.15432672872
+                  y: 9999992.77732682
+                  z: 0
+                }
+                point {
+                  x: 166025.44198269636
+                  y: 9999993.0148225669
+                  z: 0
+                }
+                point {
+                  x: 166025.770495163
+                  y: 9999993.19154196
+                  z: 0
+                }
+                point {
+                  x: 166026.12720285536
+                  y: 9999993.30067402
+                  z: 0
+                }
+                point {
+                  x: 166026.49835782161
+                  y: 9999993.3380126618
+                  z: 0
+                }
+                point {
+                  x: 166026.59446936991
+                  y: 9999993.3381996918
+                  z: 0
+                }
+                point {
+                  x: 166027.09401091846
+                  y: 9999993.339171784
+                  z: 0
+                }
+              }
+            }
+          }
+          type: RIGHT_BOUNDARY
+        }
+      }
+    }
+  }
+  junction_id {
+    id: "10"
+  }
+  type: CITY_ROAD
+}
+road {
+  id {
+    id: "16"
+  }
+  section {
+    id {
+      id: "0"
+    }
+    lane_id {
+      id: "16_0_-1"
+    }
+    boundary {
+      outer_polygon {
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 166017.58576948632
+                  y: 9999990.8172665
+                  z: 0
+                }
+                point {
+                  x: 166017.58576424548
+                  y: 9999990.9221154563
+                  z: 0
+                }
+                point {
+                  x: 166017.59701428429
+                  y: 9999991.38317501
+                  z: 0
+                }
+                point {
+                  x: 166017.63078360457
+                  y: 9999991.8431338221
+                  z: 0
+                }
+                point {
+                  x: 166017.68699150236
+                  y: 9999992.3008926529
+                  z: 0
+                }
+                point {
+                  x: 166017.76550364826
+                  y: 9999992.7553575225
+                  z: 0
+                }
+                point {
+                  x: 166017.86613240914
+                  y: 9999993.2054423224
+                  z: 0
+                }
+                point {
+                  x: 166017.98863729619
+                  y: 9999993.65007141
+                  z: 0
+                }
+                point {
+                  x: 166018.13272553909
+                  y: 9999994.0881821867
+                  z: 0
+                }
+                point {
+                  x: 166018.29805278714
+                  y: 9999994.5187276248
+                  z: 0
+                }
+                point {
+                  x: 166018.48422393028
+                  y: 9999994.94067878
+                  z: 0
+                }
+                point {
+                  x: 166018.6907940454
+                  y: 9999995.35302725
+                  z: 0
+                }
+                point {
+                  x: 166018.917269458
+                  y: 9999995.7547875755
+                  z: 0
+                }
+                point {
+                  x: 166019.16310892295
+                  y: 9999996.1449996047
+                  z: 0
+                }
+                point {
+                  x: 166019.42772491754
+                  y: 9999996.5227307845
+                  z: 0
+                }
+                point {
+                  x: 166019.71048504551
+                  y: 9999996.8870783914
+                  z: 0
+                }
+                point {
+                  x: 166020.01071354939
+                  y: 9999997.2371716835
+                  z: 0
+                }
+                point {
+                  x: 166020.32769292378
+                  y: 9999997.5721739847
+                  z: 0
+                }
+                point {
+                  x: 166020.66127310507
+                  y: 9999997.8917791769
+                  z: 0
+                }
+                point {
+                  x: 166021.01015731826
+                  y: 9999998.1946042422
+                  z: 0
+                }
+                point {
+                  x: 166021.37350240478
+                  y: 9999998.4799173363
+                  z: 0
+                }
+                point {
+                  x: 166021.75043025787
+                  y: 9999998.7470289338
+                  z: 0
+                }
+                point {
+                  x: 166022.14002994518
+                  y: 9999998.9952935
+                  z: 0
+                }
+                point {
+                  x: 166022.54135990958
+                  y: 9999999.2241110448
+                  z: 0
+                }
+                point {
+                  x: 166022.95345024543
+                  y: 9999999.43292858
+                  z: 0
+                }
+                point {
+                  x: 166023.37530504196
+                  y: 9999999.62124145
+                  z: 0
+                }
+                point {
+                  x: 166023.80590479047
+                  y: 9999999.7885945551
+                  z: 0
+                }
+                point {
+                  x: 166024.24420884828
+                  y: 9999999.934583446
+                  z: 0
+                }
+                point {
+                  x: 166024.68915795319
+                  y: 10000000.05885531
+                  z: 0
+                }
+                point {
+                  x: 166025.13967678376
+                  y: 10000000.161109814
+                  z: 0
+                }
+                point {
+                  x: 166025.59467655822
+                  y: 10000000.241099838
+                  z: 0
+                }
+                point {
+                  x: 166026.0530576657
+                  y: 10000000.298632067
+                  z: 0
+                }
+                point {
+                  x: 166026.51371232345
+                  y: 10000000.333567463
+                  z: 0
+                }
+                point {
+                  x: 166026.97552725393
+                  y: 10000000.345821595
+                  z: 0
+                }
+                point {
+                  x: 166027.08014374884
+                  y: 10000000.346025169
+                  z: 0
+                }
+              }
+            }
+          }
+          type: LEFT_BOUNDARY
+        }
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 166021.0892032581
+                  y: 9999990.8174416143
+                  z: 0
+                }
+                point {
+                  x: 166021.08919801738
+                  y: 9999990.9222905673
+                  z: 0
+                }
+                point {
+                  x: 166021.11749902624
+                  y: 9999991.5012803636
+                  z: 0
+                }
+                point {
+                  x: 166021.20218955068
+                  y: 9999992.0747414753
+                  z: 0
+                }
+                point {
+                  x: 166021.34246047976
+                  y: 9999992.6371952035
+                  z: 0
+                }
+                point {
+                  x: 166021.53697170148
+                  y: 9999993.1832680143
+                  z: 0
+                }
+                point {
+                  x: 166021.78386490641
+                  y: 9999993.70774287
+                  z: 0
+                }
+                point {
+                  x: 166022.08078134077
+                  y: 9999994.2056090739
+                  z: 0
+                }
+                point {
+                  x: 166022.42488434259
+                  y: 9999994.6721101459
+                  z: 0
+                }
+                point {
+                  x: 166022.81288644142
+                  y: 9999995.102789253
+                  z: 0
+                }
+                point {
+                  x: 166023.24092158559
+                  y: 9999995.4931715783
+                  z: 0
+                }
+                point {
+                  x: 166023.70521369873
+                  y: 9999995.8396470826
+                  z: 0
+                }
+                point {
+                  x: 166024.20127721992
+                  y: 9999996.13886844
+                  z: 0
+                }
+                point {
+                  x: 166024.72431964229
+                  y: 9999996.3879448548
+                  z: 0
+                }
+                point {
+                  x: 166025.26928781392
+                  y: 9999996.58446998
+                  z: 0
+                }
+                point {
+                  x: 166025.83091675676
+                  y: 9999996.7265451718
+                  z: 0
+                }
+                point {
+                  x: 166026.40378053207
+                  y: 9999996.8127978332
+                  z: 0
+                }
+                point {
+                  x: 166026.98234466027
+                  y: 9999996.8423946723
+                  z: 0
+                }
+                point {
+                  x: 166027.08696115518
+                  y: 9999996.84259825
+                  z: 0
+                }
+              }
+            }
+          }
+          type: RIGHT_BOUNDARY
+        }
+      }
+    }
+  }
+  junction_id {
+    id: "10"
+  }
+  type: CITY_ROAD
+}

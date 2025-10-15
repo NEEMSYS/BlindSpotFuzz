@@ -2,6 +2,7 @@ import time
 from typing import List
 from logging import Logger
 from threading import Thread
+from apollo.coverage import compute_occlusion_coverage
 from modules.common.proto.header_pb2 import Header
 from modules.perception.proto.perception_obstacle_pb2 import PerceptionObstacles
 from apollo.utils import localization_to_obstacle, obstacle_to_polygon
@@ -11,7 +12,7 @@ from utils import get_logger
 from config import PERCEPTION_FREQUENCY
 from apollo.ApolloRunner import ApolloRunner
 
-from apollo.blindspot import get_hidden_vehicle_id, calculate_overlapping_blindspot_angle, is_within_sensor_range, get_yaw_from_orientation
+from apollo.blindspot import compute_blindspot_angle, get_occluded_vehicle_id, is_within_sensor_range
 
 
 class MessageBroker:
@@ -64,6 +65,7 @@ class MessageBroker:
         """
         header_sequence_num = 0
         curr_time = 0.0
+        global_covered_cells = set()
         while self.spinning:
             # retrieve localization of running instances
             locations = dict()
@@ -88,25 +90,32 @@ class MessageBroker:
                 if runner.nid not in locations:
                     continue
                 ego_position = locations[runner.nid].pose.position
+                ego_heading = locations[runner.nid].pose.heading
                 ego_orientation = locations[runner.nid].pose.orientation
                 # Get leading vehicles ID and position (ID is used to get the hidden vehicle if there is blindspot)
                 leading_vehicles_info = {k: locations[k].pose.position for k in locations if k != runner.nid}
-                # Calculate relative position of the leading vehicles
                 relative_positions = {k: (npc_position.x - ego_position.x, npc_position.y - ego_position.y) 
                                       for k, npc_position in leading_vehicles_info.items()}
                 # Check if atleast two leading vehicle are within the sensor range
                 r_positions = {k: relative_position for k, relative_position in relative_positions.items() 
                                if is_within_sensor_range(relative_position)}
                 if len(r_positions.keys()) >= 2:
-                    # Calculate blindspot angle between ego vehicle's orientation and relative position of leading vehicles
-                    ego_yaw = get_yaw_from_orientation(ego_orientation)
-                    blindspot_angle = calculate_overlapping_blindspot_angle(ego_yaw, r_positions.values())
+                    # Compute blindspot angle between ego vehicle's orientation and relative position of leading vehicles
+                    blindspot_angle = compute_blindspot_angle(ego_orientation, r_positions.values())
 
                 if blindspot_angle > 0:
                     # update blindspot angle
-                    runner.set_blindspot_angle_beta(blindspot_angle)
-                    # publish obstacle to only visible instances
-                    hidden_vehicle_id = get_hidden_vehicle_id(r_positions)
+                    runner.set_blindspot_angle(blindspot_angle)
+                    hidden_vehicle_id = get_occluded_vehicle_id(r_positions)
+                    occluded_object = obs_poly[hidden_vehicle_id]
+
+                    newly_covered = compute_occlusion_coverage(ego_position, ego_heading, occluded_object)
+                    runner.update_coverage(newly_covered)
+                    
+                    # global_covered_cells.update(newly_covered)
+                    # print(f"New coverage: {len(newly_covered)}, Total unique coverage: {len(global_covered_cells)}\n")
+
+                    # publish only visible obstacle instances
                     header = Header(
                                 timestamp_sec=time.time(),
                                 module_name='MAGGIE',

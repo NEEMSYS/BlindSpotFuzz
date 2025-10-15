@@ -1,0 +1,1206 @@
+hdmap_version: "1"
+hdmap_district: ""
+node {
+  lane_id: "0_0_-1"
+  length: 56.546296091318681
+  right_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 56.546296091318681
+    }
+  }
+  cost: 29.181492757428362
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165921.27145588986
+          y: 10000001.891852457
+          z: 0
+        }
+        point {
+          x: 165977.87315383297
+          y: 10000002.001993552
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165921.27145588986
+        y: 10000001.891852457
+        z: 0
+      }
+      length: 56.546296091318681
+    }
+  }
+  is_virtual: false
+  road_id: "0"
+}
+node {
+  lane_id: "0_0_-2"
+  length: 56.546296091318681
+  left_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 56.546296091318681
+    }
+  }
+  right_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 56.546296090903077
+    }
+  }
+  cost: 29.181492757428362
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165921.27827325719
+          y: 9999998.3884224743
+          z: 0
+        }
+        point {
+          x: 165977.87997119367
+          y: 9999998.4985652082
+          z: 0
+        }
+        point {
+          x: 165977.87997119414
+          y: 9999998.4985652082
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165921.27827325719
+        y: 9999998.3884224743
+        z: 0
+      }
+      length: 56.546296091318681
+    }
+  }
+  is_virtual: false
+  road_id: "0"
+}
+node {
+  lane_id: "0_0_-3"
+  length: 56.546296091318695
+  left_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 56.546296090903091
+    }
+  }
+  cost: 29.181492757428369
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165921.28509072616
+          y: 9999994.8849924915
+          z: 0
+        }
+        point {
+          x: 165977.88678865659
+          y: 9999994.9951368645
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165921.28509072616
+        y: 9999994.8849924915
+        z: 0
+      }
+      length: 56.546296091318695
+    }
+  }
+  is_virtual: false
+  road_id: "0"
+}
+node {
+  lane_id: "1_0_-1"
+  length: 35.156607750382847
+  right_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 35.156607750382847
+    }
+  }
+  cost: 18.143050303184271
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165980.37560355972
+          y: 10000002.006863061
+          z: 0
+        }
+        point {
+          x: 166015.56664230529
+          y: 10000002.075341182
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165980.37560355972
+        y: 10000002.006863061
+        z: 0
+      }
+      length: 35.156607750382847
+    }
+  }
+  is_virtual: false
+  road_id: "1"
+}
+node {
+  lane_id: "1_0_-2"
+  length: 35.156607750382847
+  left_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 35.156607750382847
+    }
+  }
+  right_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 35.156607750382847
+    }
+  }
+  cost: 18.143050303184271
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165980.38242092036
+          y: 9999998.5034347884
+          z: 0
+        }
+        point {
+          x: 166015.57345966215
+          y: 9999998.57191393
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165980.38242092036
+        y: 9999998.5034347884
+        z: 0
+      }
+      length: 35.156607750382847
+    }
+  }
+  is_virtual: false
+  road_id: "1"
+}
+node {
+  lane_id: "1_0_-3"
+  length: 35.156607750382847
+  left_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 35.156607750382847
+    }
+  }
+  cost: 18.143050303184271
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165980.38923838263
+          y: 9999995.00000652
+          z: 0
+        }
+        point {
+          x: 166015.5802771204
+          y: 9999995.0684866775
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165980.38923838263
+        y: 9999995.00000652
+        z: 0
+      }
+      length: 35.156607750382847
+    }
+  }
+  is_virtual: false
+  road_id: "1"
+}
+node {
+  lane_id: "2_0_-1"
+  length: 94.718407321462536
+  right_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 94.718407321462536
+    }
+  }
+  cost: 48.880735049077032
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166027.07696733938
+          y: 10000002.09773908
+          z: 0
+        }
+        point {
+          x: 166121.88807818445
+          y: 10000002.28223158
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166027.07696733938
+        y: 10000002.09773908
+        z: 0
+      }
+      length: 94.718407321462536
+    }
+  }
+  is_virtual: false
+  road_id: "2"
+}
+node {
+  lane_id: "2_0_-2"
+  length: 94.718407321462536
+  left_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 94.718407321462536
+    }
+  }
+  right_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 94.718407321462536
+    }
+  }
+  cost: 48.880735049077032
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166027.08378469502
+          y: 9999998.5943121612
+          z: 0
+        }
+        point {
+          x: 166121.89489552926
+          y: 9999998.7788074072
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166027.08378469502
+        y: 9999998.5943121612
+        z: 0
+      }
+      length: 94.718407321462536
+    }
+  }
+  is_virtual: false
+  road_id: "2"
+}
+node {
+  lane_id: "2_0_-3"
+  length: 94.718407321462536
+  left_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 94.718407321462536
+    }
+  }
+  cost: 48.880735049077032
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166027.09060215193
+          y: 9999995.0908852424
+          z: 0
+        }
+        point {
+          x: 166121.90171297564
+          y: 9999995.2753832322
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166027.09060215193
+        y: 9999995.0908852424
+        z: 0
+      }
+      length: 94.718407321462536
+    }
+  }
+  is_virtual: false
+  road_id: "2"
+}
+node {
+  lane_id: "3_0_-1"
+  length: 70.746439722595142
+  right_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 70.746439722595142
+    }
+  }
+  cost: 36.509671916348637
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166019.34104674566
+          y: 9999920.0015065838
+          z: 0
+        }
+        point {
+          x: 166019.3374863849
+          y: 9999990.817354057
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166019.34104674566
+        y: 9999920.0015065838
+        z: 0
+      }
+      length: 70.746439722595142
+    }
+  }
+  is_virtual: false
+  road_id: "3"
+}
+node {
+  lane_id: "3_0_-2"
+  length: 70.74643972259517
+  left_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 70.74643972259517
+    }
+  }
+  cost: 36.509671916348651
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166022.84448046674
+          y: 9999920.0016837474
+          z: 0
+        }
+        point {
+          x: 166022.84092010604
+          y: 9999990.8175291717
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166022.84448046674
+        y: 9999920.0016837474
+        z: 0
+      }
+      length: 70.74643972259517
+    }
+  }
+  is_virtual: false
+  road_id: "3"
+}
+node {
+  lane_id: "5_0_-1"
+  length: 2.5000009344730021
+  right_out {
+    start {
+      s: 2.499998275499749
+    }
+    end {
+      s: 2.5000009344730021
+    }
+  }
+  cost: 1.2901598195763762
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165977.87315383297
+          y: 10000002.001993552
+          z: 0
+        }
+        point {
+          x: 165979.15989213769
+          y: 10000002.004497411
+          z: 0
+        }
+        point {
+          x: 165980.375600898
+          y: 10000002.006863056
+          z: 0
+        }
+        point {
+          x: 165980.37560157542
+          y: 10000002.006863056
+          z: 0
+        }
+        point {
+          x: 165980.37560355972
+          y: 10000002.006863061
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165977.87315383297
+        y: 10000002.001993552
+        z: 0
+      }
+      length: 2.5000009344730021
+    }
+  }
+  is_virtual: false
+  road_id: "5"
+}
+node {
+  lane_id: "5_0_-2"
+  length: 2.5000009344730163
+  left_out {
+    start {
+      s: 2.4999982754997632
+    }
+    end {
+      s: 2.5000009344730163
+    }
+  }
+  right_out {
+    start {
+      s: 2.4999998887419608
+    }
+    end {
+      s: 2.5000009344730163
+    }
+  }
+  cost: 1.2901598195763835
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165977.87997119414
+          y: 9999998.4985652082
+          z: 0
+        }
+        point {
+          x: 165979.16670949862
+          y: 9999998.5010691043
+          z: 0
+        }
+        point {
+          x: 165980.38241893612
+          y: 9999998.5034347847
+          z: 0
+        }
+        point {
+          x: 165980.38241987355
+          y: 9999998.5034347866
+          z: 0
+        }
+        point {
+          x: 165980.38242092036
+          y: 9999998.5034347884
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165977.87997119414
+        y: 9999998.4985652082
+        z: 0
+      }
+      length: 2.5000009344730163
+    }
+  }
+  is_virtual: false
+  road_id: "5"
+}
+node {
+  lane_id: "5_0_-3"
+  length: 2.5000009344730092
+  left_out {
+    start {
+      s: 2.4999998887419537
+    }
+    end {
+      s: 2.5000009344730092
+    }
+  }
+  cost: 1.2901598195763797
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 165977.88678865659
+          y: 9999994.9951368645
+          z: 0
+        }
+        point {
+          x: 165979.17352696107
+          y: 9999994.9976408
+          z: 0
+        }
+        point {
+          x: 165980.38923639833
+          y: 9999995.0000065137
+          z: 0
+        }
+        point {
+          x: 165980.38923838263
+          y: 9999995.00000652
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 165977.88678865659
+        y: 9999994.9951368645
+        z: 0
+      }
+      length: 2.5000009344730092
+    }
+  }
+  is_virtual: false
+  road_id: "5"
+}
+node {
+  lane_id: "11_0_-1"
+  length: 11.499065524044042
+  right_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 11.499065524044042
+    }
+  }
+  cost: 5.9342507025602069
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166015.56664230529
+          y: 10000002.075341182
+          z: 0
+        }
+        point {
+          x: 166026.57742579072
+          y: 10000002.096767025
+          z: 0
+        }
+        point {
+          x: 166027.07696733938
+          y: 10000002.09773908
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166015.56664230529
+        y: 10000002.075341182
+        z: 0
+      }
+      length: 11.499065524044042
+    }
+  }
+  is_virtual: false
+  road_id: "11"
+}
+node {
+  lane_id: "11_0_-2"
+  length: 11.499065524044042
+  left_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 11.499065524044042
+    }
+  }
+  right_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 11.499065524044042
+    }
+  }
+  cost: 5.9342507025602069
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166015.57345966215
+          y: 9999998.57191393
+          z: 0
+        }
+        point {
+          x: 166026.58424314635
+          y: 9999998.5933400914
+          z: 0
+        }
+        point {
+          x: 166027.08378469502
+          y: 9999998.5943121612
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166015.57345966215
+        y: 9999998.57191393
+        z: 0
+      }
+      length: 11.499065524044042
+    }
+  }
+  is_virtual: false
+  road_id: "11"
+}
+node {
+  lane_id: "11_0_-3"
+  length: 11.499065524044042
+  left_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 11.499065524044042
+    }
+  }
+  cost: 5.9342507025602069
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166015.5802771204
+          y: 9999995.0684866775
+          z: 0
+        }
+        point {
+          x: 166017.58223573514
+          y: 9999995.0723823979
+          z: 0
+        }
+        point {
+          x: 166024.58910223277
+          y: 9999995.08601744
+          z: 0
+        }
+        point {
+          x: 166026.59106060344
+          y: 9999995.0899131577
+          z: 0
+        }
+        point {
+          x: 166027.09060215193
+          y: 9999995.0908852424
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166015.5802771204
+        y: 9999995.0684866775
+        z: 0
+      }
+      length: 11.499065524044042
+    }
+  }
+  is_virtual: false
+  road_id: "11"
+}
+node {
+  lane_id: "13_0_-1"
+  length: 6.9385754607074617
+  left_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 0.19904488320448555
+    }
+  }
+  left_out {
+    start {
+      s: 6.5832554116889588
+    }
+    end {
+      s: 6.9385754607074617
+    }
+  }
+  cost: 23.580747167356741
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166022.84092010604
+          y: 9999990.8175291717
+          z: 0
+        }
+        point {
+          x: 166022.84089504328
+          y: 9999991.31896925
+          z: 0
+        }
+        point {
+          x: 166022.84089023969
+          y: 9999991.4150809832
+          z: 0
+        }
+        point {
+          x: 166022.85847446357
+          y: 9999991.7747779023
+          z: 0
+        }
+        point {
+          x: 166022.91109505168
+          y: 9999992.1310392581
+          z: 0
+        }
+        point {
+          x: 166022.99824915302
+          y: 9999992.4804605525
+          z: 0
+        }
+        point {
+          x: 166023.11910390772
+          y: 9999992.8197026588
+          z: 0
+        }
+        point {
+          x: 166023.27250440727
+          y: 9999993.1455237214
+          z: 0
+        }
+        point {
+          x: 166023.45698473044
+          y: 9999993.45481014
+          z: 0
+        }
+        point {
+          x: 166023.67078195175
+          y: 9999993.74460632
+          z: 0
+        }
+        point {
+          x: 166023.91185298859
+          y: 9999994.012142919
+          z: 0
+        }
+        point {
+          x: 166024.17704809218
+          y: 9999994.253964331
+          z: 0
+        }
+        point {
+          x: 166024.46469957707
+          y: 9999994.4685864672
+          z: 0
+        }
+        point {
+          x: 166024.77202912414
+          y: 9999994.6539363712
+          z: 0
+        }
+        point {
+          x: 166025.096068351
+          y: 9999994.8082238175
+          z: 0
+        }
+        point {
+          x: 166025.43368748314
+          y: 9999994.9299586
+          z: 0
+        }
+        point {
+          x: 166025.78162558249
+          y: 9999995.01796493
+          z: 0
+        }
+        point {
+          x: 166026.13652204425
+          y: 9999995.0713927858
+          z: 0
+        }
+        point {
+          x: 166026.49494905514
+          y: 9999995.08972613
+          z: 0
+        }
+        point {
+          x: 166026.59106060344
+          y: 9999995.0899131577
+          z: 0
+        }
+        point {
+          x: 166027.09060215193
+          y: 9999995.0908852424
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166022.84092010604
+        y: 9999990.8175291717
+        z: 0
+      }
+      length: 6.9385754607074617
+    }
+  }
+  is_virtual: false
+  road_id: "13"
+}
+node {
+  lane_id: "16_0_-1"
+  length: 12.2166625001769
+  cost: 26.304576478238879
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 166019.3374863849
+          y: 9999990.817354057
+          z: 0
+        }
+        point {
+          x: 166019.33748114406
+          y: 9999990.9222030118
+          z: 0
+        }
+        point {
+          x: 166019.37414132786
+          y: 9999991.672207091
+          z: 0
+        }
+        point {
+          x: 166019.48384661117
+          y: 9999992.4150494933
+          z: 0
+        }
+        point {
+          x: 166019.66554889845
+          y: 9999993.1436333
+          z: 0
+        }
+        point {
+          x: 166019.91751225322
+          y: 9999993.8509978112
+          z: 0
+        }
+        point {
+          x: 166020.23732948297
+          y: 9999994.5303850491
+          z: 0
+        }
+        point {
+          x: 166020.62194513681
+          y: 9999995.1753043272
+          z: 0
+        }
+        point {
+          x: 166021.0676846967
+          y: 9999995.7795942556
+          z: 0
+        }
+        point {
+          x: 166021.57028968271
+          y: 9999996.3374816068
+          z: 0
+        }
+        point {
+          x: 166022.12553944951
+          y: 9999996.8438878972
+          z: 0
+        }
+        point {
+          x: 166022.72782197356
+          y: 9999997.293337997
+          z: 0
+        }
+        point {
+          x: 166023.37131855765
+          y: 9999997.6814897321
+          z: 0
+        }
+        point {
+          x: 166024.04981233331
+          y: 9999998.0045931432
+          z: 0
+        }
+        point {
+          x: 166024.75674832053
+          y: 9999998.2595267054
+          z: 0
+        }
+        point {
+          x: 166025.48529675853
+          y: 9999998.4438274875
+          z: 0
+        }
+        point {
+          x: 166026.22841908637
+          y: 9999998.5557149481
+          z: 0
+        }
+        point {
+          x: 166026.97893594444
+          y: 9999998.5941081326
+          z: 0
+        }
+        point {
+          x: 166027.08355243935
+          y: 9999998.5943117086
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 166019.3374863849
+        y: 9999990.817354057
+        z: 0
+      }
+      length: 12.2166625001769
+    }
+  }
+  is_virtual: false
+  road_id: "16"
+}
+edge {
+  from_lane_id: "0_0_-1"
+  to_lane_id: "5_0_-1"
+  cost: 0
+  direction_type: FORWARD
+}
+edge {
+  from_lane_id: "0_0_-1"
+  to_lane_id: "0_0_-2"
+  cost: 500
+  direction_type: RIGHT
+}
+edge {
+  from_lane_id: "0_0_-2"
+  to_lane_id: "5_0_-2"
+  cost: 0
+  direction_type: FORWARD
+}
+edge {
+  from_lane_id: "0_0_-2"
+  to_lane_id: "0_0_-1"
+  cost: 500
+  direction_type: LEFT
+}
+edge {
+  from_lane_id: "0_0_-3"
+  to_lane_id: "5_0_-3"
+  cost: 0
+  direction_type: FORWARD
+}
+edge {
+  from_lane_id: "1_0_-1"
+  to_lane_id: "11_0_-1"
+  cost: 0
+  direction_type: FORWARD
+}
+edge {
+  from_lane_id: "1_0_-1"
+  to_lane_id: "1_0_-2"
+  cost: 848.03654032338557
+  direction_type: RIGHT
+}
+edge {
+  from_lane_id: "1_0_-2"
+  to_lane_id: "11_0_-2"
+  cost: 0
+  direction_type: FORWARD
+}
+edge {
+  from_lane_id: "1_0_-2"
+  to_lane_id: "1_0_-1"
+  cost: 848.03654032338557
+  direction_type: LEFT
+}
+edge {
+  from_lane_id: "1_0_-2"
+  to_lane_id: "1_0_-3"
+  cost: 848.03654032338557
+  direction_type: RIGHT
+}
+edge {
+  from_lane_id: "1_0_-3"
+  to_lane_id: "11_0_-3"
+  cost: 0
+  direction_type: FORWARD
+}
+edge {
+  from_lane_id: "1_0_-3"
+  to_lane_id: "1_0_-2"
+  cost: 848.03654032338557
+  direction_type: LEFT
+}
+edge {
+  from_lane_id: "2_0_-1"
+  to_lane_id: "2_0_-2"
+  cost: 500
+  direction_type: RIGHT
+}
+edge {
+  from_lane_id: "2_0_-2"
+  to_lane_id: "2_0_-1"
+  cost: 500
+  direction_type: LEFT
+}
+edge {
+  from_lane_id: "2_0_-2"
+  to_lane_id: "2_0_-3"
+  cost: 500
+  direction_type: RIGHT
+}
+edge {
+  from_lane_id: "2_0_-3"
+  to_lane_id: "2_0_-2"
+  cost: 500
+  direction_type: LEFT
+}
+edge {
+  from_lane_id: "3_0_-1"
+  to_lane_id: "16_0_-1"
+  cost: 0
+  direction_type: FORWARD
+}
+edge {
+  from_lane_id: "3_0_-1"
+  to_lane_id: "3_0_-2"
+  cost: 500
+  direction_type: RIGHT
+}
+edge {
+  from_lane_id: "3_0_-2"
+  to_lane_id: "13_0_-1"
+  cost: 0
+  direction_type: FORWARD
+}
+edge {
+  from_lane_id: "3_0_-2"
+  to_lane_id: "3_0_-1"
+  cost: 500
+  direction_type: LEFT
+}
+edge {
+  from_lane_id: "5_0_-1"
+  to_lane_id: "1_0_-1"
+  cost: 0
+  direction_type: FORWARD
+}
+edge {
+  from_lane_id: "5_0_-2"
+  to_lane_id: "1_0_-2"
+  cost: 0
+  direction_type: FORWARD
+}
+edge {
+  from_lane_id: "5_0_-3"
+  to_lane_id: "1_0_-3"
+  cost: 0
+  direction_type: FORWARD
+}
+edge {
+  from_lane_id: "11_0_-1"
+  to_lane_id: "2_0_-1"
+  cost: 0
+  direction_type: FORWARD
+}
+edge {
+  from_lane_id: "11_0_-1"
+  to_lane_id: "11_0_-2"
+  cost: 4533.4746104091346
+  direction_type: RIGHT
+}
+edge {
+  from_lane_id: "11_0_-2"
+  to_lane_id: "2_0_-2"
+  cost: 0
+  direction_type: FORWARD
+}
+edge {
+  from_lane_id: "11_0_-2"
+  to_lane_id: "11_0_-1"
+  cost: 4533.4746104091346
+  direction_type: LEFT
+}
+edge {
+  from_lane_id: "11_0_-2"
+  to_lane_id: "11_0_-3"
+  cost: 4533.4746104091346
+  direction_type: RIGHT
+}
+edge {
+  from_lane_id: "11_0_-3"
+  to_lane_id: "2_0_-3"
+  cost: 0
+  direction_type: FORWARD
+}
+edge {
+  from_lane_id: "11_0_-3"
+  to_lane_id: "11_0_-2"
+  cost: 4533.4746104091346
+  direction_type: LEFT
+}
+edge {
+  from_lane_id: "13_0_-1"
+  to_lane_id: "2_0_-3"
+  cost: 0
+  direction_type: FORWARD
+}
+edge {
+  from_lane_id: "16_0_-1"
+  to_lane_id: "2_0_-2"
+  cost: 0
+  direction_type: FORWARD
+}
