@@ -147,7 +147,7 @@ These Apollo setup steps usually need to be completed only once.
 Clone this repository:
 
 ```bash
-git clone https://github.com/[TODO: your-github-username]/BlindSpotFuzz.git
+git clone https://github.com/NEEMSYS/BlindSpotFuzz.git
 cd BlindSpotFuzz
 ```
 
