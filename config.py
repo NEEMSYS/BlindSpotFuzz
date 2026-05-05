@@ -42,7 +42,7 @@ MAX_PD_COUNT = 5
 """Number of pedestrians you wish to include in simulations"""
 RUN_FOR_HOUR = 12
 """Number of hours you wish to run"""
-HD_MAP_PATH = f'{DT_ROOT}/data/maps/merge/base_map.bin'
+HD_MAP_PATH = f'{DT_ROOT}/data/maps/borregas_ave/base_map.bin'
 """The HD map you are currently using"""
 
 # Constants =================================
